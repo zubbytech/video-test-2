@@ -1,0 +1,81 @@
+{
+  "title": "The Phoenix Lights",
+  "theme": "wayne_violet",
+  "format": "16:9",
+  "fps": 30,
+  "music": {"mood": "mystery", "level": 1.0},
+  "photo_grade": "archival",
+
+  "cards": [
+    {"id": "paper", "type": "doc", "kind": "clipping", "title": "THE DESERT EVENING", "w": 760,
+     "lines": ["LIGHTS OVER PHOENIX", ["Thousands report a silent", 24], ["formation crossing the state", 24]],
+     "x": 1000, "y": 900, "rot": -3, "t": 0.2},
+    {"id": "witness", "type": "doc", "kind": "note", "w": 560,
+     "lines": [["WITNESS STATEMENT", 30], "", "- SILENT", "- V-SHAPED", "- BLOTTED OUT THE STARS"],
+     "x": 2050, "y": 820, "rot": 4, "t": "@witnesses-0.3"},
+    {"id": "log", "type": "doc", "kind": "classified", "title": "SIGHTING LOG", "w": 620,
+     "lines": ["13 MAR 1997", "", "19:55  HENDERSON, NV", "20:15  PRESCOTT, AZ", "20:30  PHOENIX, AZ", "20:45  TUCSON, AZ"],
+     "x": 1350, "y": 2050, "rot": -2, "t": "@formation#1-0.2"},
+    {"id": "gov", "type": "silhouette", "label": "GOV. FIFE SYMINGTON", "w": 420,
+     "x": 3300, "y": 1150, "rot": 3, "t": "@when"},
+    {"id": "press", "type": "doc", "kind": "clipping", "title": "THE CAPITOL WIRE", "w": 760,
+     "lines": ["GOVERNOR UNMASKS 'CULPRIT'", ["Aide appears in alien", 24], ["costume at briefing", 24]],
+     "x": 4000, "y": 1850, "rot": -4, "t": "@press-0.3"},
+    {"id": "mil", "type": "doc", "kind": "classified", "title": "OFFICIAL EXPLANATION", "w": 640,
+     "lines": ["SOURCE: MILITARY", "", "ILLUMINATION FLARES", "A-10 TRAINING EXERCISE", "~~XXXXXXXXXXXXXX", "TIME: APPROX 22:00"],
+     "x": 3300, "y": 2950, "rot": 2, "t": "@military-0.3"}
+  ],
+
+  "camera": [
+    {"t": 0, "focus": "paper", "rot": -1.5},
+    {"t": "@witnesses-0.2", "focus": "witness", "rot": 1.5},
+    {"t": "@formation#1", "focus": "log", "rot": -1},
+    {"t": "@drifted", "focus": "log", "zoom": 1.55, "dy": 70, "fill": 0.7},
+    {"t": "@when", "focus": "gov", "rot": 1.5},
+    {"t": "@press", "focus": "press", "rot": -1},
+    {"t": "@military", "focus": "mil", "rot": 1},
+    {"t": "@symington#2-0.4", "focus": ["gov", "log"], "fill": 0.6},
+    {"t": "@nearly", "overview": true}
+  ],
+
+  "overlays": [
+    {"type": "year", "t0": "@march", "t1": "@thousands-0.2", "small": "13 MARCH", "big": "1997"},
+    {"type": "thesis", "t0": "@that may", "t1": "@ten-0.15", "old": "THE FLARES EXPLAIN IT.", "new": "NOT THE FORMATION", "size": 120},
+    {"type": "year", "t0": "@ten", "t1": "@changed+0.2", "small": "TEN YEARS LATER", "big": "2007"},
+    {"type": "end", "t0": "@phoenix lights-0.2", "title": "THE PHOENIX LIGHTS", "sub": "officially unexplained", "brand": "PIPELINE POWERED BY WAYNE"}
+  ],
+
+  "tags": [
+    {"at": {"card": "paper", "u": 0.3, "v": -0.2}, "text": "ARIZONA", "t": "@arizona", "off": [60, -90]},
+    {"at": {"card": "witness", "line": 2}, "text": "NO ENGINE NOISE", "t": "@silent", "off": [300, -70]},
+    {"at": {"card": "log", "line": 3}, "text": "PRESCOTT", "t": "@prescott", "off": [230, -60]},
+    {"at": {"card": "log", "line": 4}, "text": "PHOENIX", "t": "@phoenix#1", "off": [250, -10]},
+    {"at": {"card": "log", "line": 5}, "text": "TUCSON", "t": "@tucson", "off": [250, 40]},
+    {"at": {"card": "gov", "u": 0, "v": 0.45}, "text": "HELD A JOKE PRESS CONFERENCE", "t": "@called", "off": [-200, 60]},
+    {"at": {"card": "mil", "line": 3}, "text": "EXPLAINS 22:00 ORBS ONLY", "t": "@may", "off": [120, 70]},
+    {"at": {"card": "gov", "u": 0.45, "v": 0}, "text": "'I SAW IT MYSELF'", "t": "@seen", "off": [60, -80]}
+  ],
+
+  "circles": [
+    {"on": {"card": "witness", "line": 2}, "t": "@silent", "dur": 0.45},
+    {"on": {"card": "log", "line": 2}, "t": "@formation#1+0.6", "dur": 0.45}
+  ],
+  "underlines": [
+    {"card": "mil", "line": 2, "t": "@flares", "dur": 0.45},
+    {"card": "press", "line": 0, "t": "@alien", "dur": 0.5}
+  ],
+  "strings": [
+    {"from": {"card": "witness", "u": -0.5, "v": 0.2}, "to": {"card": "paper", "u": 0.5, "v": -0.1}, "t": "@described", "dur": 0.8},
+    {"from": {"card": "gov", "u": -0.5, "v": 0.2}, "to": {"card": "log", "u": 0.5, "v": -0.3}, "t": "@craft", "dur": 0.9}
+  ],
+  "stamps": [
+    {"text": "RIDICULED", "at": {"card": "press", "u": 0.18, "v": 0.32}, "rot": -11, "t": "@laughed", "size": 100}
+  ],
+  "network_reveal": "@nearly",
+
+  "inserts": [
+    {"type": "vintage", "t0": "@hours-0.3", "t1": "@when-0.15",
+     "title": "ARIZONA  ·  13 MARCH 1997",
+     "scene": {"kind": "sky", "lights": 5, "label": "22:00 - ORBS OVER THE DESERT"}}
+  ]
+}

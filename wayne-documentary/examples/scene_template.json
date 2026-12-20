@@ -1,0 +1,40 @@
+{
+  "title": "WORKING TITLE",
+  "theme": "map_board",
+  "format": "16:9",
+  "fps": 30,
+  "music": {"mood": "dark", "level": 1.0},
+  "photo_grade": "archival",
+
+  "map": {"image": "assets/map.jpg", "x": 1500, "y": 1000, "scale": 3, "tint": true},
+
+  "cards": [
+    {"id": "hero", "type": "photo", "src": "assets/hero.jpg", "w": 700, "x": 900, "y": 720, "rot": -3, "t": 0.2},
+    {"id": "who", "type": "silhouette", "label": "NAME OF PERSON", "w": 420, "x": 2000, "y": 520, "rot": 4, "t": "@name"},
+    {"id": "memo", "type": "doc", "kind": "classified", "title": "MEMO", "w": 560,
+     "lines": ["DATE", "", "KEY FACT ONE", "KEY FACT TWO", "~~REDACTED LINE"], "x": 2500, "y": 1600, "rot": -2, "t": "@memo"}
+  ],
+
+  "camera": [
+    {"t": 0, "focus": "hero", "rot": -1.5},
+    {"t": "@name", "focus": "who", "rot": 1.5},
+    {"t": "@memo", "focus": "memo"},
+    {"t": "@finally", "overview": true}
+  ],
+
+  "overlays": [
+    {"type": "year", "t0": "@1914", "t1": "@1914>end+1.5", "small": "28 JUNE", "big": "1914"},
+    {"type": "end", "t0": "@last words-0.2", "title": "THE TITLE", "sub": "the one-line answer", "brand": "PIPELINE POWERED BY WAYNE"}
+  ],
+
+  "tags": [{"at": {"card": "who", "u": 0, "v": 0.5}, "text": "WHO THEY ARE", "t": "@name+0.4", "off": [60, 40]}],
+  "circles": [{"on": {"card": "memo", "line": 2}, "t": "@fact"}],
+  "underlines": [{"card": "memo", "line": 3, "t": "@second"}],
+  "strings": [{"from": {"card": "who", "u": 0.5, "v": 0}, "to": {"map": [349, 414]}, "t": "@there", "dur": 0.8}],
+  "routes": [],
+  "stamps": [{"text": "DENIED", "at": {"card": "memo", "u": 0.2, "v": 0.3}, "rot": -12, "t": "@denied"}],
+  "hits": [],
+  "network_reveal": "@finally",
+  "inserts": [],
+  "captions": {"on": false, "max_words": 3, "emphasis": []}
+}

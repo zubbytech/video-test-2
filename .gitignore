@@ -1,0 +1,13 @@
+# Downloads from Google Drive (source of truth is Drive, not git)
+google_drive/
+
+# Render outputs / generated video (large)
+documentaries/*/out/
+*.mp4
+
+# Python
+__pycache__/
+*.pyc
+
+# Local venv / tool shims (see setup.sh)
+.wayne-doc/
