@@ -52,3 +52,14 @@ Police say a third load was stopped — and one more person is believed to still
 Title: Stolen at 01:42: The $200M Chip Truck
 Hook (≤60s, 9:16): "At 01:42 a truck with $200 million of AI chips was reported stolen. By sunrise, police had caught the driver — and found a second trailer, a third load stopped, and a suspect still at large."
 To produce: copy the project, set "format": "9:16" (captions on), re-run stills + render/sound/finish/qc.
+
+## Drive archive (added 2026-12-20)
+Everything needed, organized under Test1 > "The $200 Million Heist" (separate folders):
+- Project folder: https://drive.google.com/drive/folders/1aveobZmAr9FvyeqIwfXqwRXAxl5TlhIB
+- 01 Video: https://drive.google.com/drive/folders/1U-fanWrBb2Gx3vgPYDY4FLX4ps3hJvcY
+- 02 Thumbnails: https://drive.google.com/drive/folders/1_SZ-U3EO8YGqaQy-A8ChnHygj8TpV9UW
+- 03 Upload Package: https://drive.google.com/drive/folders/1uA77j6YDvRGqlMa8KdWkW3goIdXbqmdf
+- 04 Script and Voiceover: https://drive.google.com/drive/folders/1mStHmZ4NPsUTXZIyJMZGtgek7luhqf4H
+- 05 Project and QC: https://drive.google.com/drive/folders/17coegxlu-FN8GgkwnGF1YOHi_iV8Jj_G
+- 1080p video file: https://drive.google.com/file/d/1XviQ55DxJnJktCdtBEh6Oz1BF2S6tRwW/view?usp=drivesdk
+Note: Drive video is a 1080p web copy (70 MB, 3.2 Mbps re-encode of the 211 MB master, audio unchanged) due to the 100 MB upload limit.
