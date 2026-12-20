@@ -1,0 +1,1183 @@
+{
+  "title": "The $200 Million Heist",
+  "theme": "map_board",
+  "format": "16:9",
+  "fps": 30,
+  "music": {
+    "mood": "tense",
+    "level": 1.0
+  },
+  "photo_grade": "archival",
+  "map": {
+    "image": "assets/map.jpg",
+    "x": 900,
+    "y": 900,
+    "scale": 2,
+    "tint": true,
+    "opacity": 0.9,
+    "feather": 320
+  },
+  "cards": [
+    {
+      "id": "hero",
+      "type": "photo",
+      "src": "assets/hero.jpg",
+      "w": 850,
+      "caption": "NIGHT FREEWAY",
+      "x": 850,
+      "y": 850,
+      "rot": -3,
+      "t": 0.2
+    },
+    {
+      "id": "chips",
+      "type": "photo",
+      "src": "assets/chips.jpg",
+      "w": 760,
+      "caption": "THE CARGO",
+      "x": 1850,
+      "y": 700,
+      "rot": 3,
+      "t": "@two hundred million#1-0.3"
+    },
+    {
+      "id": "export",
+      "type": "doc",
+      "kind": "classified",
+      "title": "EXPORT CONTROLS",
+      "w": 620,
+      "lines": [
+        "UNITED STATES RULES",
+        "",
+        "MOST ADVANCED AI CHIPS",
+        "RESTRICTED FROM CHINA",
+        [
+          "TOP CHIPS: HUNDREDS OF",
+          24
+        ],
+        [
+          "THOUSANDS OF DOLLARS EACH",
+          24
+        ]
+      ],
+      "x": 2950,
+      "y": 720,
+      "rot": -2,
+      "t": "@export controls-0.4"
+    },
+    {
+      "id": "warehouse",
+      "type": "photo",
+      "src": "assets/warehouse.jpg",
+      "w": 820,
+      "caption": "INLAND EMPIRE",
+      "x": 3980,
+      "y": 780,
+      "rot": -4,
+      "t": "@Southern California-0.3"
+    },
+    {
+      "id": "log",
+      "type": "doc",
+      "kind": "classified",
+      "title": "INCIDENT LOG",
+      "w": 640,
+      "lines": [
+        "9 DEC 2026 \u00b7 01:42",
+        "",
+        "REPORT: ONTARIO POLICE",
+        "RIG FLEEING: I-15 NORTH",
+        "STOP: FOOTHILL BOULEVARD"
+      ],
+      "x": 2050,
+      "y": 2050,
+      "rot": -3,
+      "t": "@one forty-0.4"
+    },
+    {
+      "id": "truckstop",
+      "type": "photo",
+      "src": "assets/truckstop.jpg",
+      "w": 800,
+      "caption": "TRUCK STOP \u00b7 ONTARIO",
+      "x": 880,
+      "y": 2120,
+      "rot": 3,
+      "t": "@East Guasti Road-0.6"
+    },
+    {
+      "id": "singh",
+      "type": "silhouette",
+      "label": "AMRINDER SINGH \u00b7 25",
+      "w": 420,
+      "x": 3300,
+      "y": 2250,
+      "rot": 4,
+      "t": "@Amrinder Singh-0.3"
+    },
+    {
+      "id": "bhanu",
+      "type": "silhouette",
+      "label": "PARTAP RANA BHANU \u00b7 36",
+      "w": 420,
+      "x": 4180,
+      "y": 1720,
+      "rot": -4,
+      "t": "@Partap Rana Bhanu-0.3"
+    },
+    {
+      "id": "weiske",
+      "type": "doc",
+      "kind": "note",
+      "w": 600,
+      "lines": [
+        [
+          "FONTANA PD",
+          30
+        ],
+        "",
+        "\"A SOPHISTICATED\"",
+        "\"CRIMINAL SYNDICATE\"",
+        "- SURVEILLANCE",
+        "- COUNTER-SURVEILLANCE"
+      ],
+      "x": 1150,
+      "y": 3150,
+      "rot": 2,
+      "t": "@Nathan Weiske-0.3"
+    },
+    {
+      "id": "thirdload",
+      "type": "doc",
+      "kind": "classified",
+      "title": "THIRD LOAD",
+      "w": 620,
+      "lines": [
+        "STATUS: PREVENTED",
+        "",
+        "THIRD LOAD STOPPED",
+        "ONE MORE PERSON",
+        "BELIEVED AT LARGE"
+      ],
+      "x": 2280,
+      "y": 3180,
+      "rot": -3,
+      "t": "@third load-0.3"
+    },
+    {
+      "id": "methods",
+      "type": "doc",
+      "kind": "note",
+      "w": 640,
+      "lines": [
+        [
+          "CARGO THEFT METHODS",
+          28
+        ],
+        "",
+        "- POSE AS LEGIT CARRIERS",
+        "- FOLLOW TO REST STOPS",
+        "- STEAL TRUCKS WHILE DRIVERS SLEEP",
+        "\"NOBODY ASKS FOR A LICENSE\""
+      ],
+      "x": 3380,
+      "y": 3100,
+      "rot": 3,
+      "t": "@Cargo thieves-0.3"
+    },
+    {
+      "id": "oakland",
+      "type": "doc",
+      "kind": "telegram",
+      "title": "AUGUST \u00b7 OAKLAND",
+      "w": 700,
+      "lines": [
+        "$11.4M NVIDIA HARDWARE",
+        "",
+        "LEFT OAKLAND",
+        "BOUND: FORT WORTH, TEXAS",
+        "LOST TRACK: SAN BERNARDINO CO."
+      ],
+      "x": 4280,
+      "y": 2980,
+      "rot": -4,
+      "t": "@vanish-0.4"
+    },
+    {
+      "id": "court",
+      "type": "doc",
+      "kind": "classified",
+      "title": "COURT RECORD",
+      "w": 660,
+      "lines": [
+        "RANCHO CUCAMONGA",
+        "",
+        "CHARGE: GRAND THEFT",
+        "PLEA: NOT GUILTY",
+        "BAIL: $100,000 EACH",
+        "NEXT: 21 + 28 DEC"
+      ],
+      "x": 1250,
+      "y": 3680,
+      "rot": -2,
+      "t": "@not guilty-0.3"
+    },
+    {
+      "id": "openq",
+      "type": "doc",
+      "kind": "note",
+      "w": 620,
+      "lines": [
+        [
+          "STILL UNKNOWN",
+          30
+        ],
+        "",
+        "- WHICH CHIP MODELS",
+        "- WHERE TRAILERS TAKEN",
+        "- WHERE CARGO WAS GOING",
+        "- OAKLAND LINK?"
+      ],
+      "x": 2750,
+      "y": 3620,
+      "rot": 2,
+      "t": "@which chip models-0.4"
+    }
+  ],
+  "camera": [
+    {
+      "t": 0,
+      "focus": "hero",
+      "rot": -1.5
+    },
+    {
+      "t": "@Inside-0.2",
+      "focus": "hero",
+      "zoom": 1.45,
+      "rot": 1.2
+    },
+    {
+      "t": "@two hundred million#1-0.2",
+      "focus": "chips",
+      "rot": -1
+    },
+    {
+      "t": "@How does",
+      "focus": [
+        "hero",
+        "chips"
+      ],
+      "fill": 0.62,
+      "rot": 1.5
+    },
+    {
+      "t": "@artificial intelligence-0.3",
+      "focus": "chips",
+      "zoom": 1.5,
+      "dy": 60,
+      "rot": -1.2
+    },
+    {
+      "t": "@restricted from China-0.2",
+      "focus": "export",
+      "rot": 1
+    },
+    {
+      "t": "@black market",
+      "focus": "export",
+      "zoom": 1.5,
+      "dy": 70,
+      "rot": -1.5
+    },
+    {
+      "t": "@hundreds of thousands",
+      "focus": "chips",
+      "rot": 1.3
+    },
+    {
+      "t": "@Southern California",
+      "focus": "warehouse",
+      "rot": -1
+    },
+    {
+      "t": "@one forty-0.2",
+      "focus": "log",
+      "rot": 1.5
+    },
+    {
+      "t": "@truck stop on East Guasti Road-0.3",
+      "focus": "truckstop",
+      "rot": -1.2
+    },
+    {
+      "t": "@Interstate fifteen",
+      "at": {
+        "map": [
+          835,
+          405
+        ]
+      },
+      "zoom": 1.7,
+      "rot": 1
+    },
+    {
+      "t": "@Foothill Boulevard",
+      "at": {
+        "map": [
+          845,
+          360
+        ]
+      },
+      "zoom": 1.9,
+      "rot": -1
+    },
+    {
+      "t": "@Rancho Cucamonga",
+      "at": {
+        "map": [
+          835,
+          395
+        ]
+      },
+      "zoom": 1.7,
+      "dy": 60,
+      "rot": 1.2
+    },
+    {
+      "t": "@Amrinder Singh-0.2",
+      "focus": "singh",
+      "rot": -1.4
+    },
+    {
+      "t": "@freight were recovered",
+      "focus": [
+        "singh",
+        "log"
+      ],
+      "fill": 0.6,
+      "rot": 1
+    },
+    {
+      "t": "@opening move",
+      "at": {
+        "map": [
+          790,
+          405
+        ]
+      },
+      "zoom": 1.5,
+      "rot": -1
+    },
+    {
+      "t": "@following the rig",
+      "at": {
+        "map": [
+          835,
+          405
+        ]
+      },
+      "zoom": 1.6,
+      "rot": 1.3
+    },
+    {
+      "t": "@Palmdale",
+      "at": {
+        "map": [
+          720,
+          190
+        ]
+      },
+      "zoom": 1.7,
+      "rot": -1.2
+    },
+    {
+      "t": "@Partap Rana Bhanu-0.2",
+      "focus": "bhanu",
+      "rot": 1.4
+    },
+    {
+      "t": "@two trailers",
+      "focus": [
+        "singh",
+        "bhanu"
+      ],
+      "fill": 0.62,
+      "rot": -1
+    },
+    {
+      "t": "@two hundred million#2-0.2",
+      "focus": "chips",
+      "zoom": 1.35,
+      "rot": 1.2
+    },
+    {
+      "t": "@Nathan Weiske-0.2",
+      "focus": "weiske",
+      "rot": -1.3
+    },
+    {
+      "t": "@sophisticated",
+      "focus": "weiske",
+      "zoom": 1.5,
+      "dy": 60,
+      "rot": 1
+    },
+    {
+      "t": "@counter surveillance",
+      "focus": "weiske",
+      "zoom": 1.65,
+      "dy": 110,
+      "rot": -0.8
+    },
+    {
+      "t": "@third load-0.2",
+      "focus": "thirdload",
+      "rot": 1.4
+    },
+    {
+      "t": "@remains at large",
+      "focus": "thirdload",
+      "zoom": 1.45,
+      "dy": 60,
+      "rot": -1
+    },
+    {
+      "t": "@supply chain raid",
+      "focus": [
+        "singh",
+        "bhanu",
+        "thirdload"
+      ],
+      "fill": 0.62,
+      "rot": 1.1
+    },
+    {
+      "t": "@forty five percent",
+      "focus": "warehouse",
+      "rot": -1.3
+    },
+    {
+      "t": "@Cargo thieves-0.2",
+      "focus": "methods",
+      "rot": 1
+    },
+    {
+      "t": "@steal trucks",
+      "focus": "methods",
+      "zoom": 1.45,
+      "dy": 80,
+      "rot": -1.2
+    },
+    {
+      "t": "@license",
+      "focus": "methods",
+      "zoom": 1.6,
+      "dy": 130,
+      "rot": 0.9
+    },
+    {
+      "t": "@vanish-0.2",
+      "focus": "oakland",
+      "rot": -1.4
+    },
+    {
+      "t": "@eleven point four million",
+      "focus": "oakland",
+      "zoom": 1.45,
+      "dy": 60,
+      "rot": 1
+    },
+    {
+      "t": "@San Bernardino County#1",
+      "at": {
+        "map": [
+          960,
+          395
+        ]
+      },
+      "zoom": 1.8,
+      "rot": -1.1
+    },
+    {
+      "t": "@not guilty-0.2",
+      "focus": "court",
+      "rot": 1.3
+    },
+    {
+      "t": "@one hundred thousand",
+      "focus": "court",
+      "zoom": 1.5,
+      "dy": 70,
+      "rot": -1
+    },
+    {
+      "t": "@which chip models-0.2",
+      "focus": "openq",
+      "rot": 1.2
+    },
+    {
+      "t": "@cargo was going",
+      "focus": "openq",
+      "zoom": 1.5,
+      "dy": 80,
+      "rot": -1.2
+    },
+    {
+      "t": "@network behind it-0.4",
+      "overview": true
+    }
+  ],
+  "overlays": [
+    {
+      "type": "year",
+      "t0": "@December ninth",
+      "t1": "@Inside-0.2",
+      "small": "9 DECEMBER",
+      "big": "2026"
+    },
+    {
+      "type": "counter",
+      "t0": "@two hundred million#1-0.2",
+      "t1": "@two hundred million#1>end+2.4",
+      "from": 0,
+      "to": 200,
+      "prefix": "$",
+      "suffix": "M",
+      "decimals": 0,
+      "label": "RECOVERED CHIPS \u00b7 RETAIL VALUE",
+      "dur": 1.6
+    },
+    {
+      "type": "thesis",
+      "t0": "@remains at large-0.3",
+      "t1": "@forty five percent-0.2",
+      "old": "SMASH AND GRAB.",
+      "new": "SUPPLY CHAIN RAID",
+      "size": 122
+    },
+    {
+      "type": "counter",
+      "t0": "@forty five percent",
+      "t1": "@forty five percent>end+2.0",
+      "from": 0,
+      "to": 45,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "OF U.S. CARGO THEFTS \u00b7 CALIFORNIA 2025",
+      "dur": 1.4
+    },
+    {
+      "type": "end",
+      "t0": "@network behind it-0.3",
+      "title": "THE $200 MILLION HEIST",
+      "sub": "the network behind it has not been found",
+      "brand": "PIPELINE POWERED BY WAYNE"
+    }
+  ],
+  "tags": [
+    {
+      "at": {
+        "card": "hero",
+        "u": 0.25,
+        "v": -0.35
+      },
+      "text": "STOLEN TRUCK",
+      "t": "@stolen truck",
+      "off": [
+        70,
+        -80
+      ]
+    },
+    {
+      "at": {
+        "card": "chips",
+        "u": 0,
+        "v": -0.42
+      },
+      "text": "NVIDIA CHIPS",
+      "t": "@Nvidia chips#1",
+      "off": [
+        60,
+        -80
+      ]
+    },
+    {
+      "at": {
+        "card": "export",
+        "line": 3
+      },
+      "text": "RESTRICTED FROM CHINA",
+      "t": "@restricted from China+0.3",
+      "off": [
+        220,
+        -70
+      ]
+    },
+    {
+      "at": {
+        "card": "export",
+        "line": 5
+      },
+      "text": "HUNDREDS OF THOUSANDS EACH",
+      "t": "@hundreds of thousands+0.2",
+      "off": [
+        240,
+        30
+      ]
+    },
+    {
+      "at": {
+        "card": "warehouse",
+        "u": 0,
+        "v": -0.4
+      },
+      "text": "INLAND EMPIRE",
+      "t": "@Southern California+0.3",
+      "off": [
+        60,
+        -80
+      ]
+    },
+    {
+      "at": {
+        "card": "log",
+        "line": 0
+      },
+      "text": "01:42 REPORT",
+      "t": "@one forty+0.3",
+      "off": [
+        200,
+        -60
+      ]
+    },
+    {
+      "at": {
+        "card": "truckstop",
+        "u": 0.2,
+        "v": -0.4
+      },
+      "text": "EAST GUASTI ROAD",
+      "t": "@East Guasti Road+0.2",
+      "off": [
+        80,
+        -80
+      ]
+    },
+    {
+      "at": {
+        "map": [
+          770,
+          405
+        ]
+      },
+      "text": "ONTARIO",
+      "t": "@Ontario+0.2",
+      "off": [
+        -160,
+        60
+      ]
+    },
+    {
+      "at": {
+        "map": [
+          845,
+          360
+        ]
+      },
+      "text": "I-15 NORTH",
+      "t": "@Interstate fifteen+0.3",
+      "off": [
+        90,
+        -70
+      ]
+    },
+    {
+      "at": {
+        "map": [
+          845,
+          360
+        ]
+      },
+      "text": "FOOTHILL BLVD STOP",
+      "t": "@Foothill Boulevard+0.3",
+      "off": [
+        100,
+        50
+      ]
+    },
+    {
+      "at": {
+        "card": "singh",
+        "u": 0,
+        "v": 0.45
+      },
+      "text": "DRIVER \u00b7 25",
+      "t": "@Amrinder Singh+0.3",
+      "off": [
+        60,
+        70
+      ]
+    },
+    {
+      "at": {
+        "map": [
+          720,
+          190
+        ]
+      },
+      "text": "PALMDALE",
+      "t": "@Palmdale+0.2",
+      "off": [
+        -150,
+        -60
+      ]
+    },
+    {
+      "at": {
+        "card": "bhanu",
+        "u": 0,
+        "v": 0.45
+      },
+      "text": "SECOND SUSPECT \u00b7 36",
+      "t": "@Partap Rana Bhanu+0.3",
+      "off": [
+        -80,
+        70
+      ]
+    },
+    {
+      "at": {
+        "card": "weiske",
+        "line": 2
+      },
+      "text": "FONTANA PD",
+      "t": "@Nathan Weiske+0.3",
+      "off": [
+        200,
+        -60
+      ]
+    },
+    {
+      "at": {
+        "card": "weiske",
+        "line": 5
+      },
+      "text": "COUNTER-SURVEILLANCE",
+      "t": "@counter surveillance+0.2",
+      "off": [
+        220,
+        40
+      ]
+    },
+    {
+      "at": {
+        "card": "methods",
+        "u": 0.5,
+        "v": -0.5
+      },
+      "text": "REST-STOP THEFTS",
+      "t": "@rest stops+0.2",
+      "off": [
+        40,
+        -90
+      ]
+    },
+    {
+      "at": {
+        "card": "oakland",
+        "line": 0
+      },
+      "text": "AUGUST \u00b7 $11.4M",
+      "t": "@eleven point four million+0.3",
+      "off": [
+        60,
+        -80
+      ]
+    },
+    {
+      "at": {
+        "map": [
+          960,
+          395
+        ]
+      },
+      "text": "SAN BERNARDINO CO.",
+      "t": "@San Bernardino County#1+0.3",
+      "off": [
+        80,
+        -70
+      ]
+    },
+    {
+      "at": {
+        "card": "court",
+        "line": 3
+      },
+      "text": "NOT GUILTY PLEA",
+      "t": "@not guilty+0.3",
+      "off": [
+        200,
+        -40
+      ]
+    },
+    {
+      "at": {
+        "card": "court",
+        "line": 4
+      },
+      "text": "$100,000 BAIL EACH",
+      "t": "@one hundred thousand+0.3",
+      "off": [
+        180,
+        50
+      ]
+    },
+    {
+      "at": {
+        "card": "openq",
+        "u": 0,
+        "v": -0.4
+      },
+      "text": "STILL UNKNOWN",
+      "t": "@which chip models+0.3",
+      "off": [
+        60,
+        -80
+      ]
+    }
+  ],
+  "circles": [
+    {
+      "on": {
+        "card": "export",
+        "line": 3
+      },
+      "t": "@restricted from China+0.2",
+      "dur": 0.45
+    },
+    {
+      "on": {
+        "card": "log",
+        "line": 3
+      },
+      "t": "@fleeing north+0.2",
+      "dur": 0.45
+    },
+    {
+      "on": {
+        "card": "weiske",
+        "line": 2
+      },
+      "t": "@sophisticated",
+      "dur": 0.45
+    },
+    {
+      "on": {
+        "card": "court",
+        "line": 3
+      },
+      "t": "@not guilty+0.2",
+      "dur": 0.45
+    }
+  ],
+  "underlines": [
+    {
+      "card": "methods",
+      "line": 5,
+      "t": "@license-0.4",
+      "dur": 0.5
+    },
+    {
+      "card": "oakland",
+      "line": 0,
+      "t": "@eleven point four million+0.2",
+      "dur": 0.5
+    },
+    {
+      "card": "openq",
+      "line": 5,
+      "t": "@same county+0.2",
+      "dur": 0.5
+    }
+  ],
+  "strings": [
+    {
+      "from": {
+        "card": "log",
+        "u": 0.5,
+        "v": 0.1
+      },
+      "to": {
+        "card": "truckstop",
+        "u": 0.5,
+        "v": -0.2
+      },
+      "t": "@East Guasti Road-0.3",
+      "dur": 0.8
+    },
+    {
+      "from": {
+        "card": "singh",
+        "u": -0.5,
+        "v": 0
+      },
+      "to": {
+        "card": "log",
+        "u": 0.5,
+        "v": -0.2
+      },
+      "t": "@freight were recovered-0.3",
+      "dur": 0.8
+    },
+    {
+      "from": {
+        "card": "singh",
+        "u": 0.5,
+        "v": 0.1
+      },
+      "to": {
+        "card": "bhanu",
+        "u": -0.5,
+        "v": 0.1
+      },
+      "t": "@linked him",
+      "dur": 0.9
+    },
+    {
+      "from": {
+        "card": "truckstop",
+        "u": 0.5,
+        "v": -0.3
+      },
+      "to": {
+        "map": [
+          770,
+          405
+        ]
+      },
+      "t": "@Ontario+0.4",
+      "dur": 0.8
+    },
+    {
+      "from": {
+        "card": "warehouse",
+        "u": -0.2,
+        "v": 0.5
+      },
+      "to": {
+        "card": "methods",
+        "u": 0.3,
+        "v": -0.4
+      },
+      "t": "@Cargo thieves-0.2",
+      "dur": 0.9
+    },
+    {
+      "from": {
+        "card": "oakland",
+        "u": -0.4,
+        "v": 0.3
+      },
+      "to": {
+        "map": [
+          960,
+          395
+        ]
+      },
+      "t": "@lost track+0.3",
+      "dur": 0.9
+    }
+  ],
+  "routes": [
+    {
+      "points": [
+        {
+          "map": [
+            775,
+            420
+          ]
+        },
+        {
+          "map": [
+            835,
+            405
+          ]
+        },
+        {
+          "map": [
+            845,
+            360
+          ]
+        }
+      ],
+      "t": "@Interstate fifteen-0.2",
+      "dur": 2.4
+    },
+    {
+      "points": [
+        {
+          "map": [
+            835,
+            405
+          ]
+        },
+        {
+          "map": [
+            820,
+            300
+          ]
+        },
+        {
+          "map": [
+            760,
+            230
+          ]
+        },
+        {
+          "map": [
+            720,
+            190
+          ]
+        }
+      ],
+      "t": "@Palmdale-1.2",
+      "dur": 2.2,
+      "dashed": true
+    }
+  ],
+  "stamps": [
+    {
+      "text": "THIRD LOAD STOPPED",
+      "at": {
+        "card": "thirdload",
+        "u": 0.05,
+        "v": 0.34
+      },
+      "rot": -11,
+      "t": "@third load+0.6",
+      "size": 54
+    },
+    {
+      "text": "NOT GUILTY",
+      "at": {
+        "card": "court",
+        "u": 0.18,
+        "v": 0.32
+      },
+      "rot": -11,
+      "t": "@not guilty+0.7",
+      "size": 105
+    }
+  ],
+  "hits": [
+    {
+      "t": "@two hundred million#1",
+      "type": "flash",
+      "strength": 8
+    },
+    {
+      "t": "@caught him",
+      "type": "shake",
+      "strength": 10
+    }
+  ],
+  "network_reveal": "@network behind it-0.5",
+  "inserts": [
+    {
+      "type": "vintage",
+      "t0": "@East Guasti Road-1.4",
+      "t1": "@Foothill Boulevard>end+0.4",
+      "title": "ONTARIO, CALIFORNIA \u00b7 9 DEC 2026",
+      "map": {
+        "until": 0.35,
+        "roads": [
+          [
+            [
+              0,
+              640
+            ],
+            [
+              1920,
+              640
+            ]
+          ],
+          [
+            [
+              1380,
+              640
+            ],
+            [
+              1380,
+              150
+            ]
+          ]
+        ],
+        "water": [
+          [
+            [
+              -20,
+              820
+            ],
+            [
+              1940,
+              820
+            ]
+          ]
+        ],
+        "labels": [
+          [
+            90,
+            590,
+            "ONTARIO"
+          ],
+          [
+            1420,
+            300,
+            "I-15 NORTH"
+          ]
+        ],
+        "route": [
+          [
+            180,
+            640
+          ],
+          [
+            1380,
+            640
+          ],
+          [
+            1380,
+            260
+          ]
+        ],
+        "circle": [
+          320,
+          640,
+          165,
+          105
+        ],
+        "note": "TRUCK STOP \u00b7 01:42"
+      },
+      "scene": {
+        "kind": "street",
+        "label": "THE STOLEN RIG",
+        "flash": 0.72,
+        "vehicle": true
+      },
+      "intertitle": {
+        "from": 0.78,
+        "lines": [
+          "01:42.",
+          "A tractor-trailer",
+          "is reported stolen."
+        ]
+      }
+    }
+  ],
+  "captions": {
+    "on": false,
+    "max_words": 3,
+    "emphasis": []
+  }
+}
