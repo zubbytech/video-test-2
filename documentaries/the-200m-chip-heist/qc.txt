@@ -1,0 +1,6 @@
+duration    177.30s (voiceover 177.30s) OK
+loudness    -15.1 LUFS integrated, true peak -1.1 dBFS OK
+black       none OK
+freeze >4s  none OK
+file        211.4 MB
+sheet       /home/user/video-test-2/documentaries/the-200m-chip-heist/out/final_sheet.jpg
