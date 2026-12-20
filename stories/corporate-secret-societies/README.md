@@ -43,6 +43,36 @@ Outputs land in `build/`:
   (Ford, Watson, Matsushita); Huawei is represented by its map footprint and the
   Shenzhen tag rather than a portrait of a living executive.
 
+## Painting coverage (Stage 4 v2)
+
+Every sentence gets its own painting. `PIP_CUES` in `render_video.py` maps
+`(beat, u_start, u_end, image, caption)`, and each window start is snapped to the
+nearest detected **speech pause**, so cuts land on sentence boundaries in the
+actual narration — not on arithmetic. 20 paintings, 89% of the 5:06 runtime has
+a painting on screen; the remaining 11% is beat-boundary map/stat-pill beats.
+
+| Beat | Sentence | Painting |
+|---|---|---|
+| hook | army of 260,000 | sepoy army on parade, c.1800 |
+| hook | the workplace today | glass towers at blue hour |
+| 1600 | Elizabeth signs the charter | candlelit charter chamber |
+| 1600 | the Secret Committee | shuttered boardroom, sealed letters |
+| 1600 | coins, treaties, wars | East Indiamen off the coast |
+| 1914 | five dollars a day | assembly line, Highland Park |
+| 1914 | the investigators | investigator at a kitchen door |
+| 1927 | the songbook | sales rally, white shirts |
+| 1927 | congregation, camps | company summer camp |
+| Japan | calisthenics | factory courtyard, 8 a.m. |
+| Japan | dormitories | company dormitory room |
+| 1971 | Utilidors | service tunnel beneath the park |
+| 1975 | the Saturday cheer | break-room chant at dawn |
+| 1987 | wolf culture | boot-camp hall, Shenzhen |
+| 1987 | the walled campus | replica European towers |
+| 2020 | $5 trillion | towers at blue hour |
+| 2021 | the union vote | community-hall vote |
+| 2021 | half the company gone | empty open-plan office |
+| legacy | empty buildings with a dress code | empty lobby, jacket on a chair |
+
 ## Known constraints
 
 - 2 vCPU sandbox → ~60–110 ms per 1080p frame, i.e. ~10–17 min for the full 5-minute film.
