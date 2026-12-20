@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""Minimal ffprobe-compatible shim (the static ffmpeg wheel ships no ffprobe).
+
+pydub needs `ffprobe -of json -show_streams -show_format FILE` to return a JSON
+document with `streams` + `format`, so that is the primary contract here.
+Plain-text `-show_entries` forms are supported too.
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+
+DUR_RE = re.compile(r"Duration:\s*(\d+):(\d+):(\d+(?:\.\d+)?)")
+AUDIO_RE = re.compile(r"Audio:\s*([\w-]+).*?(\d+)\s*Hz,\s*(mono|stereo|[\d.]+\s*channels)")
+VIDEO_RE = re.compile(r"Video:\s*([\w-]+).*?(\d{2,5})x(\d{2,5})")
+FPS_RE = re.compile(r"(\d+(?:\.\d+)?)\s*fps")
+BITRATE_RE = re.compile(r"bitrate:\s*(\d+)\s*kb/s")
+
+
+def ffmpeg_cmd():
+    """Prefer the sibling ./ffmpeg shim so ffprobe works without PATH tweaks."""
+    sibling = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ffmpeg")
+    return sibling if os.path.exists(sibling) else "ffmpeg"
+
+
+def probe(path):
+    try:
+        out = subprocess.run(
+            [ffmpeg_cmd(), "-hide_banner", "-i", path],
+            capture_output=True, text=True, errors="ignore",
+        ).stderr
+    except FileNotFoundError:
+        sys.exit("ffprobe shim: ffmpeg not found on PATH (run ./setup.sh)")
+    if "No such file or directory" in out:
+        sys.exit(f"ffprobe shim: no such file: {path}")
+
+    info = {"streams": [], "format": {"filename": path, "format_name": "mp3"}}
+    m = DUR_RE.search(out)
+    duration = 0.0
+    if m:
+        h, mi, s = m.groups()
+        duration = int(h) * 3600 + int(mi) * 60 + float(s)
+        info["format"]["duration"] = f"{duration:.6f}"
+    m = BITRATE_RE.search(out)
+    if m:
+        info["format"]["bit_rate"] = str(int(m.group(1)) * 1000)
+
+    idx = 0
+    for m in VIDEO_RE.finditer(out):
+        codec, w, hgt = m.group(1), int(m.group(2)), int(m.group(3))
+        fps = FPS_RE.search(out[m.end():m.end() + 80])
+        info["streams"].append({
+            "index": idx, "codec_type": "video", "codec_name": codec,
+            "width": w, "height": hgt,
+            "r_frame_rate": fps.group(1) + "/1" if fps else "30/1",
+            "duration": f"{duration:.6f}",
+        })
+        idx += 1
+    for m in AUDIO_RE.finditer(out):
+        codec, sr, ch = m.group(1), int(m.group(2)), m.group(3)
+        channels = {"mono": 1, "stereo": 2}.get(ch) or int(float(ch.split()[0]))
+        info["streams"].append({
+            "index": idx, "codec_type": "audio", "codec_name": codec,
+            "sample_rate": str(sr), "channels": channels,
+            "duration": f"{duration:.6f}",
+        })
+        idx += 1
+    if not info["streams"]:
+        sys.stderr.write(out)
+        sys.exit("ffprobe shim: could not parse any stream")
+
+    # pydub parses sample format hints off stderr, in ffprobe's native layout.
+    for st in info["streams"]:
+        i = st["index"]
+        if st["codec_type"] == "audio":
+            layout = "stereo" if st["channels"] == 2 else ("mono" if st["channels"] == 1 else "5.1")
+            bps = int(info["format"].get("bit_rate", "192000")) // 1000
+            sys.stderr.write(f"  Stream #0:{i}: Audio: {st['codec_name']}, "
+                             f"{st['sample_rate']} Hz, {layout}, fltp, {bps} kb/s\n")
+        else:
+            sys.stderr.write(f"  Stream #0:{i}: Video: {st['codec_name']}, yuv420p, "
+                             f"{st['width']}x{st['height']}, 30 fps\n")
+    return info
+
+
+def main(argv):
+    args = argv[1:]
+    if not args:
+        sys.exit("usage: ffprobe [options] FILE")
+    path = args[-1]
+    info = probe(path)
+    joined = " ".join(args)
+    show = ""
+    for i, a in enumerate(args):
+        if a == "-show_entries" and i + 1 < len(args):
+            show = args[i + 1]
+        elif a.startswith("-show_entries="):
+            show = a.split("=", 1)[1]
+    flat = "nk=1" in joined or "nw=1" in joined
+    if show and flat:
+        values = []
+        if "format=duration" in show:
+            values.append(info["format"]["duration"])
+        if "stream=" in show:
+            st = info["streams"][0]
+            for key in ("sample_rate", "channels", "codec_name", "width", "height"):
+                if key in show:
+                    values.append(f"{key}={st.get(key)}")
+        print("\n".join(values))
+        return 0
+    print(json.dumps(info, indent=2))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))

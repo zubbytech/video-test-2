@@ -1,0 +1,11 @@
+#!/bin/sh
+# Repo-local ffmpeg shim.
+# The sandbox has no system ffmpeg (and no root to apt-get it), so we use the
+# static binary shipped inside the pip wheel "imageio-ffmpeg". This shim resolves
+# that binary at call time, which keeps the path stable across environments.
+FFMPEG_BIN="$(python3 -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())' 2>/dev/null)"
+if [ -z "$FFMPEG_BIN" ] || [ ! -x "$FFMPEG_BIN" ]; then
+    echo "ffmpeg shim: imageio-ffmpeg not installed. Run ./setup.sh" >&2
+    exit 127
+fi
+exec "$FFMPEG_BIN" "$@"

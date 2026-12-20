@@ -1,0 +1,121 @@
+{
+  "title": "Bizarre Corporate Workplaces That Operate Like Secret Societies",
+  "language": "en",
+  "target_seconds": 300,
+  "wpm": 145.0,
+  "total_words": 744,
+  "estimated_seconds": 307.9,
+  "format": "16:9 1920x1080 30fps",
+  "beats": [
+    {
+      "id": "hook",
+      "label": "COLD HOOK — the corporation at its peak",
+      "start": 0.0,
+      "dur": 25.24,
+      "words": 61,
+      "text": "At its height, one company commanded an army of two hundred and sixty thousand — larger than the British Army of its day — and governed a fifth of humanity. It was not a country. It was a corporation. So why do the most powerful workplaces on earth still behave like secret societies? And what happens when the initiation stops working?",
+      "cam": "Macro continental drift, span 265° -> 210°, centred on the Indian Ocean",
+      "visual": "No territories. Two thesis questions land as gold stat pills: '≈ 260,000 MEN' / '⅕ OF HUMANITY'",
+      "sfx": "sfx_bell (single, low) on 'secret societies'"
+    },
+    {
+      "id": "eic1600",
+      "label": "REWIND — 1600, the East India Company",
+      "start": 25.24,
+      "dur": 43.86,
+      "words": 106,
+      "text": "Rewind to the thirty-first of December, sixteen hundred. Elizabeth the First signs a charter handing a circle of merchants a monopoly on English trade east of the Cape of Good Hope. The East India Company. Its staff swear oaths. Its board runs a Secret Committee whose orders are kept from its own shareholders. It mints coins, signs treaties, declares wars, and pays dividends out of sovereignty. By eighteen hundred it fields an army of two hundred and sixty thousand men and rules a fifth of the world's people. This is the blueprint — a private payroll, a public flag, and a membership you cannot leave quietly.",
+      "cam": "Regional theatre: London -> Indian Ocean, span 90° -> 55°, slow eastward drift",
+      "visual": "Company fill spreads over India, Bangladesh, Pakistan, Sri Lanka. Year pill rolls 1600 -> 1800. Miniature fortress tag at Calcutta. Dashed maritime route London -> Cape -> Bombay",
+      "sfx": "sfx_tick through the year roll; sfx_coins on 'dividends'; sfx_parchment on 'charter'"
+    },
+    {
+      "id": "ford1914",
+      "label": "1914 — Ford's home inspectors",
+      "start": 69.1,
+      "dur": 29.79,
+      "words": 72,
+      "text": "Nineteen fourteen. Henry Ford doubles the daily wage to five dollars — then hires two hundred investigators to check that you deserve it. They knock on your door. They inspect your bed, your savings, your sobriety, whether your wife works, whether your children go to school. Fail, and the raise disappears. Ford called it profit-sharing. Workers called it the knock. The company had stopped buying your hours. It was auditing your life.",
+      "cam": "Tactical focus on Detroit, span 40° -> 26°, slow push-in",
+      "visual": "Left portrait card: HENRY FORD, 1863–1947. PiP painting: investigator at a kitchen door. Cream medallion row: coin, house, lock",
+      "sfx": "sfx_pop on 'five dollars'; sfx_stamp_thud + red X on 'the raise disappears'"
+    },
+    {
+      "id": "ibm1927",
+      "label": "1927 — IBM's songbook",
+      "start": 98.9,
+      "dur": 28.97,
+      "words": 70,
+      "text": "Nineteen twenty-seven. IBM prints a songbook. Salesmen sing company anthems at dawn rallies, in dark suits and white shirts, in rooms where a single word is painted on every wall: think. Thomas Watson built a corporation that behaved like a congregation — choirs, clubs, summer camps, a dress code you obeyed on your own time. Nobody called it a cult. They called it corporate culture, and every competitor copied it.",
+      "cam": "Cross-continent pan to upstate New York, span 55° -> 38°",
+      "visual": "Portrait card: THOMAS J. WATSON, 1874–1956. PiP painting: 1930s sales rally, men in white shirts. Title chip: 'THINK'",
+      "sfx": "sfx_bell (warm) on the songbook; sfx_pop on 'corporate culture'"
+    },
+    {
+      "id": "japan",
+      "label": "The same idea, as a hymn — Japan's company household",
+      "start": 127.86,
+      "dur": 22.34,
+      "words": 54,
+      "text": "In Japan the same idea arrived as a hymn. Firms opened the working day with calisthenics on the radio, sang company songs in matching uniforms, and housed new hires in dormitories run by the company. The salaryman was not an employee. He was a lifelong member of a household that happened to sell things.",
+      "cam": "Sweep to Tokyo, span 48° -> 30°",
+      "visual": "Portrait card: KONOSUKE MATSUSHITA, 1894–1989. Troop tokens -> worker clusters at a factory gate. Stat pill: '3,000,000 SALARYMEN'",
+      "sfx": "sfx_crowd (soft, distant) under 'calisthenics'; sfx_whoosh on the camera sweep"
+    },
+    {
+      "id": "disney_walmart",
+      "label": "1971 / 1975 — tunnels and the cheer",
+      "start": 150.21,
+      "dur": 38.07,
+      "words": 92,
+      "text": "By the seventies, the ritual went underground. Walt Disney World opens a second city beneath the first — tunnels the company calls Utilidors — so that no guest ever meets Snow White on a cigarette break. Employees stop being employees. They become cast members: onstage, in costume, forbidden to break character and, for decades, forbidden to grow a beard. That same decade, Walmart begins its Saturday meetings with a chant — give me a W — grown executives on their feet, spelling the founder's name into a microphone. Belonging had become liturgy.",
+      "cam": "Florida tactical beat, then a long sweep to Arkansas, span 34° -> 26° -> 46°",
+      "visual": "PiP painting: Utilidor corridor. Then a second PiP: 1970s Saturday meeting. Arrow sweep Florida -> Arkansas. Medallion: crown + X stamp over 'a beard'",
+      "sfx": "sfx_lock_clunk on 'beneath'; sfx_crowd on the cheer; sfx_stamp_thud on 'forbidden'"
+    },
+    {
+      "id": "huawei",
+      "label": "1987 — wolf culture goes global",
+      "start": 188.28,
+      "dur": 33.1,
+      "words": 80,
+      "text": "Then the model went global. Huawei, founded in nineteen eighty-seven, runs on wolf culture: military-style boot camps, a pledge of nine to nine, six days a week, and a striver agreement that trades your holiday for the mission. Its campus in Shenzhen is a walled town of copied European streets. In twenty nineteen Washington put the company on an entity list, and the world discovered how little of its inner life anyone could see. The East India Company, with semiconductors.",
+      "cam": "Eastward push to the Pearl River Delta, span 42° -> 22° (tightest shot in the film), then pull to 60°",
+      "visual": "Portrait card: REN ZHENGFEI, b. 1944. Miniature walled campus tag + padlock on the strait. Arrow sweep Shenzhen -> Washington",
+      "sfx": "sfx_war_drum on 'wolf culture'; sfx_lock_clunk on 'entity list'"
+    },
+    {
+      "id": "peak",
+      "label": "PEAK — 2020, peak congregation",
+      "start": 221.38,
+      "dur": 16.14,
+      "words": 39,
+      "text": "By twenty twenty, five of these workplaces were worth more than five trillion dollars between them. Never before had so few asked so much of so many. Peak congregation. Peak initiation. And then, quietly, the membership card stopped scanning.",
+      "cam": "Hard pull back to macro, span 50° -> 190°, centred on the Atlantic",
+      "visual": "Stat pill: '≈ $5,000,000,000,000'. Pie chart callout. Territory fills dim to hatching — contested zones",
+      "sfx": "sfx_pop on the stat pill; sfx_whoosh on the pull-back; single sfx_tick on 'stopped scanning'"
+    },
+    {
+      "id": "collapse",
+      "label": "2021–2023 — the membership card fails",
+      "start": 237.52,
+      "dur": 39.72,
+      "words": 96,
+      "text": "In twenty twenty-one, forty-seven million Americans quit their jobs. A Starbucks in Buffalo voted to unionize. Amazon's Staten Island warehouse did the same. Disney's own staff walked out in front of the castle they had been trained to protect. Quiet quitting entered the dictionary. At Twitter, a new owner demanded a hardcore pledge and half the company walked away rather than sign it. The rituals that once felt like belonging now read as surveillance — and a generation raised inside them began asking the question no charter ever answered: what, exactly, am I being initiated into?",
+      "cam": "Series of short tactical beats: Buffalo -> Staten Island -> Orlando -> San Francisco, span 30° each, 0.9 s cuts",
+      "visual": "Red-and-white X stamps slam over each map pin in sequence. Troop tokens scatter off the campuses. Stat pill: '47,000,000 QUITS · 2021'",
+      "sfx": "sfx_stamp_thud on every X; sfx_crowd on the walkouts; sfx_tick on 'dictionary'"
+    },
+    {
+      "id": "legacy",
+      "label": "LEGACY — the initiation",
+      "start": 277.24,
+      "dur": 30.62,
+      "words": 74,
+      "text": "Four centuries after a merchant's oath, the corporation still wants a soul. It still writes songs, guards doors, and divides the world into believers and outsiders. But the oath used to buy loyalty for a lifetime. Now it rents attention for a season. Every secret society survives on one promise: that the inside is worth the initiation. The companies that forget it are not cults. They are just empty buildings with a dress code.",
+      "cam": "Slow final drift out to span 240°, centred 10°E 25°N, no cuts",
+      "visual": "Territories fade to neutral. Title resolves: 'BIZARRE CORPORATE WORKPLACES' / 'THAT OPERATE LIKE SECRET SOCIETIES'. Diamond emblem settles",
+      "sfx": "sfx_bell (final resolve) on 'the initiation'"
+    }
+  ]
+}

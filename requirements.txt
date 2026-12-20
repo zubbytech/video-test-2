@@ -1,0 +1,9 @@
+# Viral Documentary Style - AI With Shane :: runtime stack
+# Tested on Python 3.11 (Debian bookworm sandbox, no root).
+numpy>=1.26,<3
+scipy>=1.11
+opencv-python-headless>=4.9
+pillow>=10.0
+pydub>=0.25.1
+imageio-ffmpeg>=0.4.9     # ships a static ffmpeg binary (no root / no apt needed)
+geopandas==0.14.4         # pinned: the last release that bundles naturalearth_lowres

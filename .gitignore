@@ -1,0 +1,24 @@
+# Ignore everything the pipeline generates (renders are big, caches are rebuildable)
+build/
+# generated art is committed on purpose (sandbox resets wipe ignored dirs)
+*.mp4
+*.wav
+*.m4a
+
+# Skill upload + scratch extraction
+google_drive/
+.skill_extract/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# local scratch shims
+.local/
+
+# preview copies for the viewer
+previews/
+
+# delivered masters
+deliverables/
