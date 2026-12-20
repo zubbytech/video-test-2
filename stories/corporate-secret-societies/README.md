@@ -10,16 +10,20 @@ Produced with the `viral-documentary-style-ai-with-shane` skill.
 | `script.md` | Human-readable timed script: timecode, VO text, camera move, visuals, SFX per beat |
 | `story.json` | Same beats, machine-readable (ids, provisional timings, cue notes) |
 | `assemble_audio.py` | Stage 4a — concatenates the 10 narration clips, locks beat in/out from the real audio, mixes orchestral bed + event-matched SFX |
-| `render_video.py` | Stage 4b — 1920x1080 @ 30 fps renderer: spline camera, territory fills, portraits, PiP, year pill, stamps, arrows |
+| `render_video.py` | Stage 4b — map cut: spline camera, territory fills, portraits, PiP paintings, year pill, stamps, arrows |
+| `render_cinematic.py` | Stage 4c — **the delivered cut**: full-frame paintings, a camera move inside every shot, cuts snapped to speech pauses, dissolves / dips / reframes, one filmic finish over the whole film |
 
 ## Reproduce
 
 ```bash
 ./setup.sh --build-map                                    # deps + relief cache
 python3 stories/corporate-secret-societies/assemble_audio.py
-python3 stories/corporate-secret-societies/render_video.py --preview 30 12   # quick slice
-python3 stories/corporate-secret-societies/render_video.py --full            # full film + mux + QA
+python3 stories/corporate-secret-societies/render_cinematic.py --preview 0 66   # 66 s proof
+python3 stories/corporate-secret-societies/render_cinematic.py --full           # delivered film
 ```
+
+`render_video.py` is the earlier map-and-PiP cut and still runs, but the delivered
+file comes from `render_cinematic.py`.
 
 Outputs land in `build/`:
 `build/audio/voiceover.mp3`, `build/audio/mix.wav`, `build/audio/timings.json`,
@@ -42,6 +46,40 @@ Outputs land in `build/`:
 - **No fictional on-screen people**: the three portrait cards are historical figures
   (Ford, Watson, Matsushita); Huawei is represented by its map footprint and the
   Shenzhen tag rather than a portrait of a living executive.
+
+## The cinematic cut (Stage 4c)
+
+The map-and-PiP version passed review but still read as a slideshow, so the
+delivery build throws the paintings full-frame and directs them.
+
+**Shot grammar.** One shot per sentence, 24 shots, each with a camera move baked
+into it: dolly push, pull-back reveal, truck left/right, tilt, diagonal drift.
+No stills, no zoom-and-hold. Moves are deliberately gentle (8-16% scale travel
+over the shot) — prestige-documentary pacing, not a thriller.
+
+**Cuts land on speech.** Every shot boundary is snapped to the nearest detected
+speech pause (`timings.json: pauses`, ±1.3 s) at load time, so the picture
+changes when the sentence changes. Three long scenes are covered by a *reframe*:
+two shots on the same painting at different crops, cut on a pause (fleet 47-65 s,
+utilidors 146-169 s, empty office 252-276 s, final lobby 276-306 s).
+
+**Transitions.** Hard cuts carry the rhythm; dissolves (18-24 f) mark era changes,
+dips-to-black (14-16 f) mark chapter turns, and the film opens from black and
+closes on a card.
+
+**One photographic finish.** Every frame — paintings alike — goes through the
+same pipeline: per-channel grade LUT (teal-shadow / warm-highlight), an 7%
+filmic S-curve, animated film grain, radial vignette. That is what makes 20
+separately generated paintings read as one film instead of a slideshow.
+
+**Type.** Tracked Inter: centred opening title over a soft scrim, chapter label
+top-left at each era, per-shot caption bottom-left (place · date), four kinetic
+fact cards, closing card. Nothing covers a face.
+
+**No map inserts in this cut.** The flat vector relief map broke the painterly
+illusion next to the paintings, so the two map inserts from the earlier build
+were replaced by reframed painting shots; the map renderer stays available in
+`render_video.py`.
 
 ## Painting coverage (Stage 4 v2)
 
