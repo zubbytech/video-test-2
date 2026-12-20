@@ -60,8 +60,12 @@ $PY wayne-documentary/scripts/wdoc.py preview documentaries/phoenix_lights_test
 # 738 frames @ 960x540 15fps -> out/preview.mp4  (valid H.264, 49.20s, silent)
 ```
 
-Results on this 2-core / 3.8 GB sandbox: `doctor` READY (2 render workers),
-lint OK, stills in ~4 s, preview render in ~40 s. `phoenix_lights_preview_small.mp4`
+Results on this 2-core / 3.8 GB sandbox: `doctor` READY (2 render workers;
+with the full setup above, including `whisper  faster-whisper ok`),
+lint OK, stills in ~4 s, preview render in ~40 s. A timing smoke test on a
+4 s synthetic clip also passed via the silence fallback (`14 words, 4.00s …
+via fallback`); the Whisper path was attempted and fell back cleanly because
+the sandbox blocks huggingface.co model downloads (see Setup). `phoenix_lights_preview_small.mp4`
 in the workspace root is a 525 KB compressed copy of that preview for quick viewing
 (git-ignored, not committed).
 
