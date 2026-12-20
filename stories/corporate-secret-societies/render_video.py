@@ -96,7 +96,12 @@ PIP_CUES = {
         (0.52, 0.96, "scene-dormitory.jpg", "THE COMPANY DORMITORY")],
     5: [(0.02, 0.60, "scene-utilidor.jpg", "UTILIDORS · WALT DISNEY WORLD, 1971"),
         (0.62, 0.96, "scene-cheer.jpg", "THE SATURDAY MORNING CHEER · 1975")],
-    7: [(0.10, 0.62, "scene-towers.jpg", "PEAK CONGREGATION · 2020")],
+    6: [(0.02, 0.42, "scene-bootcamp.jpg", "BOOT CAMP · SHENZHEN, 1987"),
+        (0.44, 0.92, "scene-campus.jpg", "THE WALLED CAMPUS · SHENZHEN")],
+    7: [(0.06, 0.80, "scene-towers.jpg", "PEAK CONGREGATION · 2020")],
+    8: [(0.02, 0.40, "scene-union.jpg", "THE UNION VOTE · 2021-22"),
+        (0.42, 0.96, "scene-emptyoffice.jpg", "HALF THE COMPANY, GONE")],
+    9: [(0.05, 0.96, "scene-emptybuilding.jpg", "THE BUILDING OUTLIVES THE OATH")],
 }
 
 CHAPTERS = {
@@ -385,10 +390,8 @@ def draw_frame(film, t):
         rc.draw_timeline(ov, year_text)
 
     # --- portrait card
-    if bi in PORTRAITS:
+    if bi in PORTRAITS and os.path.exists(os.path.join(ASSETS, PORTRAITS[bi][0])):
         name, label, yrs = PORTRAITS[bi]
-        if not os.path.exists(os.path.join(ASSETS, name)):
-            return frame
         card = film.card(name, 370, 520)
         a = ease(min(1.0, max(0.0, (t - beat["start"] - 0.35) / 0.8))) * \
             ease(min(1.0, max(0.0, (beat["end"] - t - 0.5) / 0.7)))
