@@ -2,9 +2,11 @@
 
 10:00, 1920x1080, 30 fps. The owner's narration, drawn entirely in code.
 
-No presenter character. Every person is drawn on their own (`brand/cartoon/people.py`),
-every place is drawn on its own (`brand/cartoon/places.py`), and the lettering does the
-work a host used to do.
+No main character at all: no presenter, and no recurring portrait. The film is built the
+way the earlier cartoons were - drawn places, drawn props, crowds of anonymous people and
+lettering that states the claim. The labelled character plates that used to stand in for a
+presenter were removed on the owner's instruction; each one was replaced by the place, the
+object or the line of type that carried the same beat.
 
 ## Files
 

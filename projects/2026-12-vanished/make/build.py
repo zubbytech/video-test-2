@@ -154,8 +154,8 @@ def T_timeline(t, a='3:14 PM', b='3:18 PM', note='four minutes'):
     s.rect(180, 540, 1560, 8, GREY, t + .1, 'cut', top=True)
     s.disc(CREAM, 300, 544, 26, t + .2, 'pop')
     s.disc(RED, 1620, 544, 30, t + 1.1, 'pop')
-    s.text(a, 300, 380, 120, CREAM, t + .25, 'cut', w=600, align='center', weight=900)
-    s.text(b, 1620, 380, 120, CREAM, t + 1.1, 'cut', w=600, align='center', weight=900)
+    s.text(a, 300, 380, fit(a, 120, 460), CREAM, t + .25, 'cut', w=520, align='center', weight=900)
+    s.text(b, 1560, 380, fit(b, 120, 460), CREAM, t + 1.1, 'cut', w=520, align='center', weight=900)
     s.text(note, 0, 700, 64, GREY, t + .4, 'fade', w=1920, align='center', weight=600)
     return s
 
@@ -239,7 +239,7 @@ def T_end(t, head='Case closed?', sub='No.', tail=None):
 # (kind, args) per sentence; a sentence with two entries gets two shots.
 BOARD = {
     0: [('title', 'THE PEOPLE WHO\nVANISHED', 'in plain sight')],
-    1: [('crowd', 'festival', 13, 'fest', True, 'The festival', 3.2), ('word', 'GONE', 'no struggle, no scream')],
+    1: [('crowd', 'festival', 13, None, False, 'the festival', None, 5), ('word', 'GONE', 'no struggle, no scream')],
     2: [('crowd', 'street', 12, None, False, None, None, 3)],
     3: [('word', 'NO STRUGGLE', 'no scream · no witnesses', CREAM)],
     4: [('heads', 40, None, 7, INKC, .62, 'a thousand eyes'), ('word', 'A BLINDFOLD', 'worn by everyone', CREAM)],
@@ -251,16 +251,16 @@ BOARD = {
     10: [('word', 'DISSECT', 'how the impossible happens', CREAM)],
     11: [('crowd', 'mall', 12, None, False, None, None, 5, (1.0, 1.08)),
          ('bp', (), 'surveillance · perception · the map', None)],
-    12: [('crowd', 'mall', 11, 'mall', True, 'The concourse', None, 6, (1.0, 1.06), 'flat'),
-         ('cctv', 'mall', 'CAM 04', '15:14', 'v_mall', 1.6, 700, 1020, True)],
+    12: [('crowd', 'mall', 11, None, False, 'the concourse', None, 6, (1.0, 1.06), 'flat'),
+         ('cctv', 'mall', 'CAM 04', '15:14', None, 1.6, 700, 1020, False)],
     13: [('word', 'THIN AIR', 'a busy corridor, four cameras', CREAM)],
     14: [('timeline', '3:14 PM', '3:18 PM', 'four minutes, no room for error'),
          ('solo', 'v_mall', 'The mall case', 'worry', '#3A4A57')],
-    15: [('cctv', 'vestibule', 'CAM 04', '15:14', 'v_mall', 1.55, 960, 1030, True, 'North vestibule')],
+    15: [('cctv', 'vestibule', 'CAM 04', '15:14', None, 1.55, 960, 1030, False, 'north vestibule')],
     16: [('cctv', 'vestibule', 'CAM 04', '15:18', None, 1.55, 960, 1030, False, 'no one')],
     17: [('crowd', 'street', 12, None, False, None, None, 8), ('obj', 'bag', 'no vehicle matched', RUST)],
     18: [('solo', 'v_mall', 'Unsolved', 'worry', '#4A4048')],
-    19: [('cctv', 'mall', 'CAM 07', '15:12', 'v_mall', 1.3, 1180, 1040)],
+    19: [('cctv', 'mall', 'CAM 07', '15:12', None, 1.3, 1180, 1040)],
     20: [('word', 'PHYSICS', 'or at least probability', CREAM)],
     21: [('cctv', 'mall', 'CAM 11', '15:16', None, 1.4, 960, 1010, False, 'an empty patch of floor'),
          ('num', 'ZERO', 'frames of her leaving', CREAM)],
@@ -284,10 +284,10 @@ BOARD = {
     35: [('word', 'A CASCADE', 'procedure over the trail', CREAM)],
     36: [('map', [(200, 760), (960, 640), (1700, 420)], 'the pattern travels', (1420, 360), (960, 640))],
     37: [('solo', 'v_commuter', 'The transit case', 'worry', '#42506B')],
-    38: [('cctv', 'platform', 'CAM 12', '17:52', 'v_commuter', 1.4, 900, 1010, True)],
+    38: [('cctv', 'platform', 'CAM 12', '17:52', None, 1.4, 900, 1010, False)],
     39: [('heads', 40, None, 17, '#1A2030', .6, 'eyes on the phones')],
-    40: [('crowd', 'platform', 11, 'transit', True, 'The platform', None, 19)],
-    41: [('cctv', 'platform', 'CAM 12', '17:53', 'v_commuter', 1.5, 620, 1010, True, 'the pillar'),
+    40: [('crowd', 'platform', 11, None, False, 'the platform', None, 19)],
+    41: [('cctv', 'platform', 'CAM 12', '17:53', None, 1.5, 620, 1010, False, 'the pillar'),
          ('timeline', '17:53:10', '17:53:50', 'forty seconds')],
     42: [('num', '40', 'seconds behind the pillar', CREAM)],
     43: [('word', 'NO SCREAM', 'not over the noise of the train', CREAM)],
@@ -338,7 +338,7 @@ BOARD = {
     85: [('nums', 'CHANCE', 'no longer in your favour')],
     86: [('word', 'THE NEXT ONE', 'walking into the same void', CREAM)],
     87: [('bp', (('BUILT TO PROTECT', 900, 400, CREAM),), 'and failing', (1280, 480))],
-    88: [('crowd', 'cafe', 13, 'cafe', True, 'In line for coffee', None, 53)],
+    88: [('crowd', 'cafe', 13, None, False, 'in line for coffee', None, 53)],
     89: [('heads', 44, (960, 560), 55, INKC, .58, 'lose track of someone')],
     90: [('map', [(1600, 700), (1800, 980)], 'around the corner', (1180, 880), None),
          ('word', 'NEVER BACK', None, CREAM)],
@@ -361,7 +361,7 @@ AUX = {
     8: [('word', 'NOT ALLEYS', 'your grocery run', CREAM),
         ('obj', 'ticket', 'your commute', '#3A4A57')],
     11: [('oid', 'cctv', 'the gaps in the cameras', TEAL)],
-    12: [('cctv', 'mall', 'CAM 04', '15:14', 'v_mall', 1.5, 960, 1040, True)],
+    12: [('cctv', 'mall', 'CAM 04', '15:14', None, 1.5, 960, 1040, False)],
     18: [('word', 'HAUNTED', 'four cameras, no exit', CREAM)],
     19: [('crowd', 'mall', 12, None, False, None, None, 73)],
     20: [('word', 'PROBABILITY', 'not physics this time', CREAM)],
@@ -375,7 +375,7 @@ AUX = {
     35: [('word', 'SYSTEMIC', 'procedure first', CREAM)],
     36: [('crowd', 'platform', 12, None, False, None, None, 77)],
     38: [('obj', 'ticket', 'in · and never out', TEAL)],
-    41: [('cctv', 'platform', 'CAM 12', '17:53', 'v_commuter', 1.5, 620, 1010, True)],
+    41: [('cctv', 'platform', 'CAM 12', '17:53', None, 1.5, 620, 1010, False)],
     42: [('word', 'FORTY', 'seconds', CREAM)],
     43: [('cctv', 'platform', 'CAM 12', '17:53', None, 1.4, 960, 1010, False)],
     45: [('word', 'GRAIN', 'and a sea of commuters', GREY)],
@@ -403,7 +403,7 @@ AUX = {
     86: [('heads', 40, (960, 560), 87, INKC, .58, 'the next person')],
     87: [('word', 'DENIABLE', 'the data is clear', CREAM)],
     88: [('obj', 'cup', 'in line, right next to you', TEAL),
-         ('crowd', 'cafe', 12, 'cafe', True, None, None, 53)],
+         ('crowd', 'cafe', 12, None, False, None, None, 53)],
     91: [('solo', 'v_cafe', 'Just like you', 'worry', '#4A4038')],
     92: [('word', 'SUBSCRIBE', None, CREAM)],
 }
@@ -464,21 +464,45 @@ REPLACE = {
     'PHYSICS': ('cctv', 'mall', 'CAM 11', '15:16', None, 1.4, 960, 1010, False, 'the empty patch'),
     'THE BLIND SPOT': ('heads', 40, (960, 540), 21, INKC, .6, None),
     'PUBLIC VIGILANCE': ('crowd', 'street', 13, None, False, None, None, 23),
-    'SWALLOWED': ('crowd', 'platform', 12, 'transit', False, None, None, 25),
-    'ALONE': ('solo', 'shadow', 'alone in a crowd', 'flat', '#26262C'),
-    'THE UNSEEN OBSERVER': ('solo', 'shadow', 'the unseen observer', 'flat', '#241E28'),
+    'SWALLOWED': ('crowd', 'platform', 12, None, False, None, None, 25),
+    'ALONE': ('heads', 44, (960, 540), 17, INKC, .56, 'alone in a crowd'),
+    'THE UNSEEN OBSERVER': ('heads', 46, (960, 520), 23, '#161B26', .58, 'the unseen observer'),
     'A TRAP': ('bp', (('A TRAP', 900, 620, PINK),), None, (1280, 560)),
     'TRUST': ('crowd', 'plaza', 12, None, False, None, None, 27),
     'THE PLACE': ('plaza', 'zoom'),
-    'THE NEXT ONE': ('crowd', 'cafe', 13, 'cafe', False, None, None, 29),
+    'THE NEXT ONE': ('crowd', 'cafe', 13, None, False, None, None, 29),
     'RAZOR-THIN': ('obj', 'cup', 'routine, and a mystery', '#3A3340'),
     'STAY AWARE': ('crowd', 'cafe', 12, None, False, None, None, 31),
+}
+
+
+# No main character: the labelled portrait plates are gone. Each one is replaced by the
+# place, the object or the lettering that was doing the same job in the earlier films.
+SOLO_MAP = {
+    'Walked into the light': ('crowd', 'festival', 12, None, False, None, None, 5),
+    'The mall case': ('cctv', 'mall', 'CAM 04', '15:14', None, 1.5, 960, 1010, False, 'the concourse'),
+    'North vestibule': ('cctv', 'vestibule', 'CAM 04', '15:14', None, 1.5, 960, 1010, False, 'north vestibule'),
+    'Unsolved': ('word', 'UNSOLVED', 'four minutes, then nothing', GREY),
+    'Still missing': ('cctv', 'mall', 'CAM 07', '15:15', None, 1.4, 960, 1010, False, 'still missing'),
+    'The unknown': ('heads', 42, (960, 540), 12, INKC, .58, None),
+    'The transit case': ('crowd', 'platform', 12, None, False, None, None, 15),
+    'the pillar': ('cctv', 'platform', 'CAM 12', '17:53', None, 1.45, 620, 1010, False, 'the pillar'),
+    'alone in a crowd': ('heads', 44, (960, 540), 17, INKC, .56, 'surrounded, and alone'),
+    'Alone in a crowd': ('heads', 44, (960, 540), 19, INKC, .56, None),
+    'known rhythms': ('bp', (('THE RHYTHMS', 900, 520, AMBER),), None, (1240, 600)),
+    'The unseen observer': ('heads', 46, (960, 520), 23, '#161B26', .58, 'the unseen observer'),
+    'the unseen observer': ('word', 'UNSEEN', 'observer', PINK),
+    'Just like you': ('obj', 'cup', 'just like you', '#3A3340'),
+    'You belong here': ('crowd', 'cafe', 12, None, False, None, None, 27),
 }
 
 
 def run_spec(t, spec):
     k = spec[0]
     a = spec[1:]
+    if k == 'solo':
+        spec = SOLO_MAP.get(spec[2], ('word', str(spec[2]).upper(), None))
+        k, a = spec[0], spec[1:]
     if k == 'word' and spec[1] in REPLACE:
         k, a = REPLACE[spec[1]][0], REPLACE[spec[1]][1:]
     if k == 'title':
