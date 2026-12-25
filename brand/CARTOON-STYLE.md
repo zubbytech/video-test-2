@@ -155,3 +155,19 @@ films the whole 1 minute 44 seconds in about six minutes.
 - `../projects/2026-12-cartoon-style-demo/make/build.py` is a finished example: 48 pictures in 104 seconds.
 - Reuse the cast and places. Draw a new object only when the script names one.
 - Credit photos and sources in the grey line at the bottom, as in `BRAND.md`.
+
+## Two ways to make a film
+
+| | With a host (Dec 25, demo) | Without a host (Dec 26, Vanished) |
+|---|---|---|
+| Who talks | the owner's detective, on screen | nobody: the pictures carry it |
+| People | his pose set + the cast | every person drawn individually (`brand/cartoon/people.py`) |
+| Places | 10 case sets | 11 drawn places (`brand/cartoon/places.py`) |
+| Build | `projects/2026-12-cartoon-style-demo/make/build2.py` | `projects/2026-12-vanished/make/build.py` |
+| Sound | `brand/cartoon/sound.py` | `projects/2026-12-vanished/make/sound2.py` |
+
+Both draw every frame with `brand/cartoon/stage.py` and need nothing but Pillow and ffmpeg.
+
+The hostless way leans on three shot types: a place with drawn people in it, a close-up of
+one drawn person on a colour plate, and lettering that states the claim. CCTV frames, floor
+plans and city maps do the job the host used to do.

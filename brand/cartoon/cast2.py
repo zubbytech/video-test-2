@@ -179,15 +179,18 @@ def cowboy(img, cx, cy, col):
 
 
 def hair(img, cx, cy, col, style='short'):
+    """drawn after the head, so it sits on the crown and frames the face"""
     if style == 'short':
-        m = poly_mask(img.size, [(cx - 38, cy - 22), (cx - 30, cy - 44), (cx + 30, cy - 44), (cx + 38, cy - 22),
-                                 (cx + 22, cy - 30), (cx - 22, cy - 30)])
+        m = poly_mask(img.size, [(cx - 42, cy - 34), (cx - 38, cy - 56), (cx - 18, cy - 64), (cx + 18, cy - 64),
+                                 (cx + 38, cy - 56), (cx + 42, cy - 34), (cx + 30, cy - 42), (cx + 8, cy - 34),
+                                 (cx - 10, cy - 34), (cx - 30, cy - 42)])
     elif style == 'bald':
-        m = poly_mask(img.size, [(cx - 26, cy - 36), (cx - 10, cy - 45), (cx + 12, cy - 45), (cx + 26, cy - 36),
-                                 (cx + 16, cy - 33), (cx - 16, cy - 33)])
+        m = poly_mask(img.size, [(cx - 30, cy - 42), (cx - 12, cy - 52), (cx + 12, cy - 52), (cx + 30, cy - 42),
+                                 (cx + 18, cy - 47), (cx - 18, cy - 47)])
     else:                                   # long, for a woman
-        m = poly_mask(img.size, [(cx - 42, cy + 22), (cx - 40, cy - 38), (cx + 40, cy - 38), (cx + 42, cy + 22),
-                                 (cx + 30, cy + 6), (cx - 30, cy + 6)])
+        m = poly_mask(img.size, [(cx - 54, cy + 42), (cx - 52, cy - 40), (cx - 20, cy - 66), (cx + 20, cy - 66),
+                                 (cx + 52, cy - 40), (cx + 54, cy + 42), (cx + 34, cy + 30), (cx + 40, cy - 34),
+                                 (cx + 6, cy - 40), (cx - 6, cy - 40), (cx - 40, cy - 34), (cx - 34, cy + 30)])
     layer(img, m, col)
     shade(img, m)
     layer(img, ring(m, 2), INK)
@@ -263,14 +266,14 @@ def person(kind, mood='flat', pose='stand', arms='down', talk=False, h=1.0):
         patch(img, cx - 34, 190, (40, 52, 68, 255), 'FBI')
     if cfg.get('badge'):
         star(img, cx + 32, 192, 14, cfg['badge'])
-    if cfg['hat'] is None:
-        hair(img, cx, 108, hairc, cfg.get('hstyle', 'short'))
     if cfg.get('scruff'):
         m = poly_mask(img.size, [(cx - 40, 128), (cx - 34, 152), (cx, 162), (cx + 34, 152), (cx + 40, 128),
                                  (cx + 26, 140), (cx - 26, 140)])
         layer(img, m, hairc)
         layer(img, ring(m, 1.5), INK)
     head(img, cx, 108, 46, 52, skin)
+    if cfg['hat'] is None:
+        hair(img, cx, 108, hairc, cfg.get('hstyle', 'short'))
     face(img, cx, 108, 1.0, mood=mood, talk=talk)
     if cfg['hat'] == 'cap':
         cap(img, cx, 74, cfg['hc'], band=(34, 44, 58, 255), brim=(34, 44, 58, 255))
