@@ -1,0 +1,47 @@
+<!-- Chapter title with a progress line. Undone chapters are grey, never dashed: dashes mean alleged. -->
+<!doctype html>
+<html data-composition-variables='[
+  {"id":"name","type":"string","label":"Chapter title","default":"The last train"},
+  {"id":"current","type":"number","label":"This chapter","default":2,"min":1,"max":6,"step":1},
+  {"id":"total","type":"number","label":"Number of chapters","default":5,"min":2,"max":6,"step":1}
+]'>
+<body>
+<template>
+  <style>
+    @font-face{font-family:"Schibsted Grotesk";src:url("assets/fonts/schibsted-grotesk.woff2") format("woff2");font-weight:400 900}
+    #root { position: absolute; inset: 0; background: var(--ink, #101113); color: var(--cream, #F2E9D0); font-family: "Schibsted Grotesk"; }
+    #ch-name { position: absolute; left: 192px; bottom: 500px; width: 1536px; margin: 0; font-size: 168px; line-height: 1.05; letter-spacing: -0.035em; font-weight: 600; }
+    #ch-svg { position: absolute; inset: 0; }
+  </style>
+  <div id="root" data-composition-id="chapter" data-width="1920" data-height="1080">
+    <h1 id="ch-name" data-var-text="name">The last train</h1>
+    <svg id="ch-svg" width="1920" height="1080" fill="none" stroke-width="6">
+      <path d="M208 780H1712" stroke="#4A4D53" />
+      <g id="ch-dots"></g>
+      <path id="ch-done" d="M208 780H1712" stroke="var(--cream, #F2E9D0)" />
+      <circle id="ch-start" cx="208" cy="780" r="12" fill="var(--cream, #F2E9D0)" />
+      <circle id="ch-now" cx="208" cy="780" r="22" fill="var(--cream, #F2E9D0)" />
+    </svg>
+  </div>
+  <script>
+    {
+      const v = window.__hyperframes.getVariables();
+      // Longer text gets a smaller size, so it never runs into anything.
+      const len = String(v.name).length;
+      if (len > 36) document.getElementById("ch-name").style.fontSize = len > 58 ? "104px" : "132px";
+      const total = Number(v.total) || 5, current = Math.min(Number(v.current) || 1, total);
+      const x = (n) => 208 + ((n - 1) * 1504) / (total - 1);
+      let dots = "";
+      for (let n = 1; n <= total; n++) dots += '<circle cx="' + x(n) + '" cy="780" r="12" fill="' + (n < current ? "var(--cream, #F2E9D0)" : "#6B6F76") + '" />';
+      document.getElementById("ch-dots").innerHTML = dots;
+      const from = x(Math.max(current - 1, 1)), to = x(current);
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#ch-name", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power1.out" }, 0.3);
+      tl.fromTo("#ch-done", { attr: { d: "M208 780H" + from } }, { attr: { d: "M208 780H" + to }, duration: 1.2, ease: "power2.inOut" }, 1);
+      tl.fromTo("#ch-now", { attr: { cx: from } }, { attr: { cx: to }, duration: 1.2, ease: "power2.inOut" }, 1);
+      window.__timelines["chapter"] = tl;
+    }
+  </script>
+</template>
+</body>
+</html>

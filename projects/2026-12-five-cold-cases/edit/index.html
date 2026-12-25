@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      *{box-sizing:border-box} html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#101113}
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="602.25" data-width="1920" data-height="1080">
+      <div id="h1" data-composition-id="h1" data-composition-src="compositions/h1.html" data-start="0" data-duration="79.0" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="cooper" data-composition-id="cooper" data-composition-src="compositions/cooper.html" data-start="79.0" data-duration="80.3" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="somerton" data-composition-id="somerton" data-composition-src="compositions/somerton.html" data-start="159.3" data-duration="75.0" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="zodiac" data-composition-id="zodiac" data-composition-src="compositions/zodiac.html" data-start="234.3" data-duration="80.9" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="sodder" data-composition-id="sodder" data-composition-src="compositions/sodder.html" data-start="315.2" data-duration="72.5" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="h2" data-composition-id="h2" data-composition-src="compositions/h2.html" data-start="387.7" data-duration="80.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="lost" data-composition-id="lost" data-composition-src="compositions/lost.html" data-start="467.9" data-duration="55.0" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="closing" data-composition-id="closing" data-composition-src="compositions/closing.html" data-start="522.9" data-duration="79.35" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <audio id="voiceover" class="clip" src="assets/audio/mix.m4a" data-start="0" data-duration="602.25" data-track-index="2" data-track-kind="audio" data-volume="1"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

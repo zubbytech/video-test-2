@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/gsap.min.js"></script>
+    <style>*{box-sizing:border-box} html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#101113}</style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="104.3" data-width="1920" data-height="1080">
+      <div id="hook" data-composition-id="hook" data-composition-src="compositions/hook.html" data-start="0.0" data-duration="10.0667" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="couples" data-composition-id="couples" data-composition-src="compositions/couples.html" data-start="10.0667" data-duration="20.1" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="blindspot" data-composition-id="blindspot" data-composition-src="compositions/blindspot.html" data-start="30.1667" data-duration="20.2333" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="silos" data-composition-id="silos" data-composition-src="compositions/silos.html" data-start="50.4" data-duration="21.1667" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="turf" data-composition-id="turf" data-composition-src="compositions/turf.html" data-start="71.5667" data-duration="13.3666" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="reveal" data-composition-id="reveal" data-composition-src="compositions/reveal.html" data-start="84.9333" data-duration="19.3667" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <audio id="sound" class="clip" src="assets/audio/mix.m4a" data-start="0" data-duration="104.3" data-track-index="2" data-track-kind="audio" data-volume="1"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+<!-- An unproven claim. The sentence appears, waits, then "allegedly." lands last. -->
+<!doctype html>
+<html data-composition-variables='[
+  {"id":"claim","type":"string","label":"Claim, ending in a comma","default":"He took the last bus home,"},
+  {"id":"source","type":"string","label":"Source line","default":"Source: police statement, 14 March"}
+]'>
+<body>
+<template>
+  <style>
+    @font-face{font-family:"Schibsted Grotesk";src:url("assets/fonts/schibsted-grotesk.woff2") format("woff2");font-weight:400 900}
+    #root { position: absolute; inset: 0; background: var(--ink, #101113); color: var(--cream, #F2E9D0); font-family: "Schibsted Grotesk"; }
+    #claim-text { position: absolute; left: 192px; top: 300px; width: 1400px; margin: 0; font-size: 150px; line-height: 1.06; letter-spacing: -0.035em; font-weight: 600; }
+    #claim-word { color: var(--pink, #FF93BE); }
+    #claim-source { position: absolute; left: 196px; bottom: 134px; width: 1528px; margin: 0; font-size: 36px; line-height: 1.3; font-weight: 450; color: var(--grey, #9C9789); }
+  </style>
+  <div id="root" data-composition-id="claim" data-width="1920" data-height="1080">
+    <p id="claim-text"><span id="claim-line" data-var-text="claim">He took the last bus home,</span> <span id="claim-word">allegedly.</span></p>
+    <p id="claim-source" data-var-text="source">Source: police statement, 14 March</p>
+  </div>
+  <script>
+    {
+      const v = window.__hyperframes.getVariables();
+      // Longer text gets a smaller size, so it never runs into anything.
+      const len = String(v.claim).length;
+      if (len > 44) document.getElementById("claim-text").style.fontSize = len > 80 ? "92px" : "116px";
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#claim-line", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power1.out" }, 0.3);
+      tl.fromTo("#claim-source", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power1.out" }, 0.9);
+      tl.fromTo("#claim-word", { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "none" }, 2.6);
+      window.__timelines["claim"] = tl;
+    }
+  </script>
+</template>
+</body>
+</html>

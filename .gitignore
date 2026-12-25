@@ -1,0 +1,38 @@
+# Heavy media stays out of Git (GitHub rejects files over 100 MB).
+# Back these files up elsewhere, e.g. Google Drive or an external disk.
+projects/*/footage/*
+projects/*/audio/*
+projects/*/exports/*
+assets/broll/*
+assets/music/*
+!**/.gitkeep
+
+# Editor caches and system files
+*.prproj.lock
+Adobe Premiere Pro Auto-Save/
+.DS_Store
+Thumbs.db
+node_modules/
+
+# HyperFrames working files
+.hyperframes/
+projects/*/edit/renders/
+
+# YouTube research: API key, other creators' videos, and personal notes stay out of this public repo
+.env
+research/*
+!research/.gitkeep
+brand/about_me/
+brand/ideas_doc.md
+__pycache__/
+
+# Copy of the final mix, made by make/music.py
+projects/*/edit/assets/audio/*
+# HyperFrames previews and reports
+.hyperframes/
+# Original evidence photos, licences not all confirmed
+image-search/
+
+# Rendered deliverables (kept on Google Drive) and QA contact sheets
+exports/
+brand/explorations/

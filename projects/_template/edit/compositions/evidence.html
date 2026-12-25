@@ -1,0 +1,49 @@
+<!-- One object, photo or map. If it is unproven, a dashed pink outline and "allegedly" mark it. -->
+<!doctype html>
+<html data-composition-variables='[
+  {"id":"line","type":"string","label":"Headline","default":"The phone rang once."},
+  {"id":"image","type":"string","label":"Image file in assets/","default":"assets/evidence-phone.svg"},
+  {"id":"alleged","type":"boolean","label":"Unproven: show the dashed outline","default":true},
+  {"id":"source","type":"string","label":"Source line","default":"Source: his brother, on local radio"}
+]'>
+<body>
+<template>
+  <style>
+    @font-face{font-family:"Schibsted Grotesk";src:url("assets/fonts/schibsted-grotesk.woff2") format("woff2");font-weight:400 900}
+    #root { position: absolute; inset: 0; background: var(--ink, #101113); color: var(--cream, #F2E9D0); font-family: "Schibsted Grotesk"; }
+    #ev-line { position: absolute; left: 192px; top: 300px; width: 860px; margin: 0; font-size: 150px; line-height: 1.06; letter-spacing: -0.035em; font-weight: 600; }
+    #ev-image { position: absolute; left: 1230px; top: 170px; width: 400px; height: 640px; object-fit: contain; }
+    #ev-svg { position: absolute; inset: 0; }
+    #ev-word { position: absolute; left: 1192px; top: 868px; margin: 0; font-size: 52px; line-height: 1.2; font-weight: 600; letter-spacing: -0.02em; color: var(--pink, #FF93BE); }
+    #ev-source { position: absolute; left: 196px; bottom: 134px; width: 940px; margin: 0; font-size: 36px; line-height: 1.3; font-weight: 450; color: var(--grey, #9C9789); }
+  </style>
+  <div id="root" data-composition-id="evidence" data-width="1920" data-height="1080">
+    <h1 id="ev-line" data-var-text="line">The phone rang once.</h1>
+    <img id="ev-image" alt="" data-var-src="image" src="assets/evidence-phone.svg" />
+    <svg id="ev-svg" width="1920" height="1080" fill="none">
+      <clipPath id="ev-clip"><rect id="ev-r" x="1180" y="120" width="500" height="740" /></clipPath>
+      <rect clip-path="url(#ev-clip)" x="1192" y="132" width="476" height="716" stroke="var(--pink, #FF93BE)" stroke-width="8" stroke-dasharray="28 20" />
+    </svg>
+    <p id="ev-word">allegedly</p>
+    <p id="ev-source" data-var-text="source">Source: his brother, on local radio</p>
+  </div>
+  <script>
+    {
+      const v = window.__hyperframes.getVariables();
+      // Longer text gets a smaller size, so it never runs into anything.
+      const len = String(v.line).length;
+      if (len > 34) document.getElementById("ev-line").style.fontSize = len > 60 ? "88px" : "112px";
+      if (!v.alleged) for (const id of ["ev-svg", "ev-word"]) document.getElementById(id).style.visibility = "hidden";
+      const tl = gsap.timeline({ paused: true });
+      const show = (t, at, d = 0.6) => tl.fromTo(t, { opacity: 0 }, { opacity: 1, duration: d, ease: "power1.out" }, at);
+      show("#ev-image", 0.2, 0.8);
+      show("#ev-line", 1);
+      show("#ev-source", 1.6);
+      tl.fromTo("#ev-r", { attr: { height: 0 } }, { attr: { height: 740 }, duration: 1.4, ease: "power2.inOut" }, 2.6);
+      show("#ev-word", 3.8, 0.15);
+      window.__timelines["evidence"] = tl;
+    }
+  </script>
+</template>
+</body>
+</html>

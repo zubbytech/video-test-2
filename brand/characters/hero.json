@@ -1,0 +1,121 @@
+{
+ "source": "brand/characters/main-character.png",
+ "cutout": "brand/characters/main-character-cutout.png",
+ "working_canvas": [
+  489,
+  468
+ ],
+ "palette": {
+  "INK": "#3A3431",
+  "TAN": "#A2907C",
+  "TAN_L": "#B8A691",
+  "BAND": "#4A4642",
+  "SKIN": "#FDFDFD",
+  "STUB": "#D8D8D6",
+  "SUIT": "#5E5854",
+  "SUIT_L": "#706A64",
+  "TROUS": "#4E4A46",
+  "SHOE": "#2A2724",
+  "VEST": "#89614F",
+  "CREAM": "#E8CFA8",
+  "TIE": "#8C3F3D",
+  "PAPER": "#F2E9D0"
+ },
+ "outline_px_at_canvas_width": 5,
+ "outline_colour": "#3A3431",
+ "geometry": {
+  "head": [
+   200,
+   212,
+   124,
+   100
+  ],
+  "brim": [
+   197,
+   133,
+   192,
+   38
+  ],
+  "hat_top": 172,
+  "torso_top": 268,
+  "arm_cut_x": 326,
+  "arm_cut_y": 250,
+  "hand_box": [
+   392,
+   258,
+   489,
+   362
+  ],
+  "shoulder_r": [
+   312,
+   404
+  ],
+  "shoulder_l": [
+   120,
+   402
+  ],
+  "cuff": [
+   418,
+   340
+  ],
+  "wrist": [
+   412,
+   348
+  ],
+  "brow_box": [
+   148,
+   166,
+   258,
+   191
+  ],
+  "mouth_box": [
+   172,
+   240,
+   244,
+   270
+  ]
+ },
+ "faces": {
+  "brows": [
+   "angry",
+   "flat",
+   "raise",
+   "sad",
+   "smirk",
+   "worry"
+  ],
+  "mouths": [
+   "flat",
+   "grim",
+   "open",
+   "small",
+   "smirk",
+   "talk",
+   "worry"
+  ]
+ },
+ "poses": [
+  "hero-base-angry.png",
+  "hero-base-flat.png",
+  "hero-base-smirk.png",
+  "hero-base-talk.png",
+  "hero-down.png",
+  "hero-explain.png",
+  "hero-full-stand.png",
+  "hero-full-walk.png",
+  "hero-full-walk2.png",
+  "hero-hatoff.png",
+  "hero-lean.png",
+  "hero-point.png",
+  "hero-sneak-full.png",
+  "hero-sneak.png",
+  "hero-think.png",
+  "hero-worry.png"
+ ],
+ "usage": {
+  "close_up_background": "#0A0B0D (black, as drawn)",
+  "on_colour_set": "cream edge 5px + soft shadow 16px, offset 18/22",
+  "legs": "invented: trousers #4E4A46, shoes #2A2724",
+  "crown": "invented: plain white egg, no hair"
+ }
+}

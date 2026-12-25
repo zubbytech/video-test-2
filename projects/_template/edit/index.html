@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      /* Brand colours. See brand/BRAND.md. Pink is only for alleged things. */
+      :root { --ink: #101113; --cream: #F2E9D0; --pink: #FF93BE; --grey: #9C9789; }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #101113; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="30" data-width="1920" data-height="1080">
+      <!-- Demo case, all invented. Change the words in data-variable-values.
+           Write an apostrophe as &#39; there. Copy a line to use a scene again, with a new id. -->
+      <div id="opening" data-composition-id="opening" data-composition-src="compositions/opening.html" data-start="0" data-duration="4" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="chapter" data-composition-id="chapter" data-composition-src="compositions/chapter.html" data-start="4" data-duration="4.5" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"
+        data-variable-values='{"name":"The last train","current":2,"total":5}'></div>
+      <div id="timeline" data-composition-id="timeline" data-composition-src="compositions/timeline.html" data-start="8.5" data-duration="8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"
+        data-variable-values='{"title":"Nobody saw him leave the station.","time1":"22:50","event1":"On the platform camera","time2":"23:20","event2":"Phone goes dark","time3":"00:05","event3":"Seen at the bus depot, allegedly"}'></div>
+      <div id="claim" data-composition-id="claim" data-composition-src="compositions/claim.html" data-start="16.5" data-duration="6" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"
+        data-variable-values='{"claim":"He took the last bus home,","source":"Source: police statement, 14 March"}'></div>
+      <div id="evidence" data-composition-id="evidence" data-composition-src="compositions/evidence.html" data-start="22.5" data-duration="7.5" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"
+        data-variable-values='{"line":"The phone rang once.","image":"assets/evidence-phone.svg","alleged":true,"source":"Source: his brother, on local radio"}'></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

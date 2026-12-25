@@ -1,0 +1,58 @@
+<!-- Two proven moments joined by a solid line, then one alleged moment on a dashed line. -->
+<!doctype html>
+<html data-composition-variables='[
+  {"id":"title","type":"string","label":"Headline","default":"Nobody saw him leave the station."},
+  {"id":"time1","type":"string","label":"Proven time 1","default":"22:50"},
+  {"id":"event1","type":"string","label":"Proven event 1","default":"On the platform camera"},
+  {"id":"time2","type":"string","label":"Proven time 2","default":"23:20"},
+  {"id":"event2","type":"string","label":"Proven event 2","default":"Phone goes dark"},
+  {"id":"time3","type":"string","label":"Alleged time","default":"00:05"},
+  {"id":"event3","type":"string","label":"Alleged event, ending in allegedly","default":"Seen at the bus depot, allegedly"}
+]'>
+<body>
+<template>
+  <style>
+    @font-face{font-family:"Schibsted Grotesk";src:url("assets/fonts/schibsted-grotesk.woff2") format("woff2");font-weight:400 900}
+    #root { position: absolute; inset: 0; background: var(--ink, #101113); color: var(--cream, #F2E9D0); font-family: "Schibsted Grotesk"; }
+    #tl-title { position: absolute; left: 192px; top: 150px; width: 1200px; margin: 0; font-size: 132px; line-height: 1.05; letter-spacing: -0.035em; font-weight: 600; }
+    #tl-svg { position: absolute; inset: 0; }
+    .tl-event { position: absolute; top: 742px; width: 440px; font-size: 44px; line-height: 1.25; }
+    .tl-event b { display: block; margin-bottom: 6px; font-size: 64px; line-height: 1.15; font-weight: 500; }
+    #tl-e1 { left: 192px; } #tl-e2 { left: 742px; } #tl-e3 { left: 1292px; color: var(--pink, #FF93BE); }
+  </style>
+  <div id="root" data-composition-id="timeline" data-width="1920" data-height="1080">
+    <h1 id="tl-title" data-var-text="title">Nobody saw him leave the station.</h1>
+    <svg id="tl-svg" width="1920" height="1080" fill="none" stroke-width="8">
+      <clipPath id="tl-clip1"><rect id="tl-r1" x="212" y="660" width="550" height="60" /></clipPath>
+      <clipPath id="tl-clip2"><rect id="tl-r2" x="762" y="660" width="550" height="60" /></clipPath>
+      <path clip-path="url(#tl-clip1)" d="M212 690H762" stroke="var(--cream, #F2E9D0)" />
+      <path clip-path="url(#tl-clip2)" d="M790 690H1290" stroke="var(--pink, #FF93BE)" stroke-dasharray="28 20" />
+      <circle id="tl-d1" cx="212" cy="690" r="20" fill="var(--cream, #F2E9D0)" />
+      <circle id="tl-d2" cx="762" cy="690" r="20" fill="var(--cream, #F2E9D0)" />
+      <circle id="tl-d3" cx="1312" cy="690" r="18" stroke="var(--pink, #FF93BE)" />
+    </svg>
+    <div class="tl-event" id="tl-e1"><b data-var-text="time1">22:50</b><span data-var-text="event1">On the platform camera</span></div>
+    <div class="tl-event" id="tl-e2"><b data-var-text="time2">23:20</b><span data-var-text="event2">Phone goes dark</span></div>
+    <div class="tl-event" id="tl-e3"><b data-var-text="time3">00:05</b><span data-var-text="event3">Seen at the bus depot, allegedly</span></div>
+  </div>
+  <script>
+    {
+      const v = window.__hyperframes.getVariables();
+      // Longer text gets a smaller size, so it never runs into anything.
+      const len = String(v.title).length;
+      if (len > 54) document.getElementById("tl-title").style.fontSize = len > 78 ? "84px" : "104px";
+      const tl = gsap.timeline({ paused: true });
+      const show = (t, at) => tl.fromTo(t, { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power1.out" }, at);
+      const draw = (t, at) => tl.fromTo(t, { attr: { width: 0 } }, { attr: { width: 550 }, duration: 1.2, ease: "power2.inOut" }, at);
+      show("#tl-title", 0.2);
+      show(["#tl-d1", "#tl-e1"], 1.2);
+      draw("#tl-r1", 1.6);
+      show(["#tl-d2", "#tl-e2"], 2.7);
+      draw("#tl-r2", 3.6);
+      show(["#tl-d3", "#tl-e3"], 4.7);
+      window.__timelines["timeline"] = tl;
+    }
+  </script>
+</template>
+</body>
+</html>

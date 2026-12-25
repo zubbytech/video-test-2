@@ -1,0 +1,274 @@
+<html><body><h1>The Detective: the cartoon style</h1>
+<p>The channel's second style. The dark photo style in <code>BRAND.md</code> stays; choose one for each video.
+Built on 24 December 2026 from a frame-by-frame study of two videos the owner chose, with an original host, cast and look.</p>
+<p>(see the two pose pictures in this folder)</p>
+<p><strong>The rule from <code>BRAND.md</code> still comes first: viewers can always see what is proven and what is only alleged.</strong> Pink means alleged here too. The host carries no pink badge any more: with his own red tie, pink is once again only ever "alleged".
+Built 25 December 2026 around the owner's own character art.</p>
+<h2>What the owner chose</h2>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Choice</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Host</td>
+<td>The owner's own character (the detective he supplied)</td>
+</tr>
+<tr>
+<td>Colours</td>
+<td>Full colour</td>
+</tr>
+<tr>
+<td>Jokes</td>
+<td>Small ones, never about victims</td>
+</tr>
+<tr>
+<td>Pace</td>
+<td>As fast as the videos studied, a new picture every 2 to 3 seconds</td>
+</tr>
+<tr>
+<td>Real people</td>
+<td>Real photo first, then the cartoon version</td>
+</tr>
+</tbody>
+</table>
+<h2>What the study measured</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Things You Do Daily</th>
+<th>Cold Cases 2</th>
+<th>This style</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Picture changes a minute</td>
+<td>27</td>
+<td>20.5</td>
+<td>20 to 28</td>
+</tr>
+<tr>
+<td>Average time per picture</td>
+<td>2.2 s</td>
+<td>2.9 s</td>
+<td>2 to 3 s</td>
+</tr>
+<tr>
+<td>Longest picture</td>
+<td>13.9 s</td>
+<td>19.9 s</td>
+<td>6 s</td>
+</tr>
+<tr>
+<td>Host or text on plain black</td>
+<td>33% of the time</td>
+<td>43%</td>
+<td>About a third</td>
+</tr>
+<tr>
+<td>Words a minute</td>
+<td>Not measured</td>
+<td>About 210</td>
+<td>170 to 190</td>
+</tr>
+</tbody>
+</table>
+<p>Kept from the study: the speed, frozen poses, quick pops, blur with a red circle, and photo then cartoon.
+Not kept: that channel's stick figure, red cap, logo, plain red brand colour and pixel lettering.</p>
+<h2>The host</h2>
+<p>The host is the owner's character. His art lives in <code>brand/characters/</code>:</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>main-character.png</code></td>
+<td>the drawing as supplied. Never edit it</td>
+</tr>
+<tr>
+<td><code>main-character-cutout.png</code></td>
+<td>the same drawing with the black background removed</td>
+</tr>
+<tr>
+<td><code>hero.json</code></td>
+<td>his measured palette, geometry, poses and rules</td>
+</tr>
+<tr>
+<td><code>hero-sprites/</code></td>
+<td>16 poses built from the cutout</td>
+</tr>
+<tr>
+<td><code>hero-sheet.jpg</code>, <code>hero-sheet-2.jpg</code></td>
+<td>the pose set, on black and on a colour set</td>
+</tr>
+</tbody>
+</table>
+<p><code>brand/cartoon/hero.py</code> builds the poses. It cuts him into parts (hat, head, torso, glove
+hand) from your drawing and moves those parts; it only draws what the drawing does not
+have: legs, extra arms, and the crown under the hat. His eyes and lenses are never touched.</p>
+<ul>
+<li>Tan fedora with a dark band, white egg head, heavy-lidded eyes, grey stubble, grey suit,
+  brown vest, red tie, white glove hand. Cream paper edge, like everyone else.</li>
+<li>Expression comes from the brows, the mouth and a head tilt. Not from the eyes.</li>
+<li>He talks on black with one coloured circle behind him, exactly as drawn.</li>
+<li>On a colour set he gets a 5 px cream edge and a soft shadow, so he never sinks into the scene.</li>
+<li>No moving lips. He holds one pose for a phrase, then snaps to the next with a tiny squash.</li>
+<li>Cut between waist-up and close-up every 1 to 2 seconds when he speaks for longer.</li>
+<li>Small in a bottom corner, he reacts to a scene. He never covers the main thing.</li>
+<li><strong>When a death is described, the hat comes off.</strong> No joke, no sound effects, no drums. This is the signature of the style.</li>
+</ul>
+<h2>Everyone else</h2>
+<p>The owner chose: everyone is redrawn to match the host's soft, shaded look. That means
+shading from one side, warm dark-grey outlines (<code>#3A3431</code>), and his muted palette. The flat
+bright shapes from the first demo are retired. Until that redraw is done, the demo's cast
+is a reference only.</p>
+<ul>
+<li>Same paper figures, told apart by hair, hat and clothes. Each police force keeps its own uniform and colour.</li>
+<li>An unknown killer is a dark figure with two cream eyes. Never funny, never cute.</li>
+<li>Real suspect: real photo, name strip, red arrow, then the cartoon version steps out from behind the photo.</li>
+<li>Victims: names, a photo you have the right to use, or a calm standing figure. Never show them being hurt, and never as a body.</li>
+<li>Missing people become a dashed outline.</li>
+</ul>
+<h2>Colours</h2>
+<table>
+<thead>
+<tr>
+<th>Use</th>
+<th>Colour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Black ground, dark text</td>
+<td><code>#101113</code></td>
+</tr>
+<tr>
+<td>Host hat / band / suit / vest / tie</td>
+<td><code>#A2907C</code> <code>#4A4642</code> <code>#5E5854</code> <code>#89614F</code> <code>#8C3F3D</code></td>
+</tr>
+<tr>
+<td>Host outlines</td>
+<td><code>#3A3431</code> (not black)</td>
+</tr>
+<tr>
+<td>Paper and light text</td>
+<td><code>#FBF6E6</code>, <code>#F2E9D0</code></td>
+</tr>
+<tr>
+<td>Circles, arrows, "no", stamps</td>
+<td>Red <code>#E2553D</code></td>
+</tr>
+<tr>
+<td>Big moments, badges</td>
+<td>Yellow <code>#F0B43C</code></td>
+</tr>
+<tr>
+<td>Behind the host</td>
+<td>Teal <code>#2F7F79</code>, amber <code>#C98F3C</code>, brick <code>#B5533C</code></td>
+</tr>
+<tr>
+<td>Good news, solved</td>
+<td>Green <code>#6E9A52</code></td>
+</tr>
+<tr>
+<td>Alleged only</td>
+<td>Pink <code>#FF93BE</code></td>
+</tr>
+</tbody>
+</table>
+<p>Scenes use strong flat colours with no outlines inside the shapes. Real photos stay black and cream, so the viewer never mistakes a drawing for evidence.</p>
+<h2>Lettering</h2>
+<ul>
+<li>Schibsted Grotesk, ExtraBold and Black. Normal capitals, not all capitals. Stamps are the only exception.</li>
+<li>Words in a scene sit on a strip of paper, tilted 2 to 5 degrees. One to four words.</li>
+<li>Give every line time to be read: half a second, plus a third of a second for each word.</li>
+</ul>
+<h2>Movement</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>How</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>New scene</td>
+<td>Hard cut on the word</td>
+<td>0 s</td>
+</tr>
+<tr>
+<td>Object, label</td>
+<td>Pops from nothing, slightly past full size</td>
+<td>0.27 s</td>
+</tr>
+<tr>
+<td>Person</td>
+<td>Jumps up from the bottom</td>
+<td>0.3 s</td>
+</tr>
+<tr>
+<td>Heavy thing</td>
+<td>Drops from the top</td>
+<td>0.2 s</td>
+</tr>
+<tr>
+<td>Stamp</td>
+<td>Slams from large to small</td>
+<td>0.1 s</td>
+</tr>
+<tr>
+<td>Look here</td>
+<td>Everything blurs and darkens, a red circle stays sharp</td>
+<td>0.18 s</td>
+</tr>
+<tr>
+<td>Lists</td>
+<td>One item at a time, each on its spoken word</td>
+<td></td>
+</tr>
+<tr>
+<td>Walking</td>
+<td>Two leg positions, changed about six times a second</td>
+<td></td>
+</tr>
+<tr>
+<td>Background</td>
+<td>Rays turn slowly, scenes creep in by 2 to 6%</td>
+<td>Whole picture</td>
+</tr>
+</tbody>
+</table>
+<p>Every picture appears on the word it shows. No slow fades between scenes.</p>
+<h2>Jokes</h2>
+<ul>
+<li>The joke is on the host, bad police work, paperwork or a silly claim.</li>
+<li>Take the script literally: "silo" becomes farm silos, "hit a wall" becomes a wall.</li>
+<li>No joke in any sentence about a victim, a family or how someone died.</li>
+<li>Never two jokes in a row before a serious line. Leave one plain picture between them.</li>
+</ul>
+<h2>Sound</h2>
+<ul>
+<li>The voice is always the loudest.</li>
+<li>Light "sneaking" music: plucked bass, soft brushes. About 16 dB under the voice.</li>
+<li>A small pop, swish or thud on what moves. Never on every single thing.</li>
+<li>Drums stop when a death is told. Everything stops for one second before the big answer.</li>
+</ul>
+<h2>The big answer</h2>
+<ol>
+<li>A stamp shows the old answer.</li>
+<li>Silence. The host looks at the viewer.</li>
+<li>A full yellow screen with two or three words and one deep hit.</li>
+<li>The real photo and name, then what is proven and what is not, line by line, with sources.</li>
+</ol>
+<p>Leave a gap of about 9 seconds in the voice for this.</p></body></html>

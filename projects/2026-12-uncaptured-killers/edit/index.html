@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      *{box-sizing:border-box} html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#101113}
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="649.5" data-width="1920" data-height="1080">
+      <div id="intro" data-composition-id="intro" data-composition-src="compositions/intro.html" data-start="0" data-duration="63.0" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="i70" data-composition-id="i70" data-composition-src="compositions/i70.html" data-start="63.0" data-duration="79.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="tears" data-composition-id="tears" data-composition-src="compositions/tears.html" data-start="142.2" data-duration="85.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="gilgo" data-composition-id="gilgo" data-composition-src="compositions/gilgo.html" data-start="227.4" data-duration="90.3" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="parkway" data-composition-id="parkway" data-composition-src="compositions/parkway.html" data-start="317.7" data-duration="91.5" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="oakland" data-composition-id="oakland" data-composition-src="compositions/oakland.html" data-start="409.2" data-duration="88.6" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="chicago" data-composition-id="chicago" data-composition-src="compositions/chicago.html" data-start="497.8" data-duration="88.1" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="closing" data-composition-id="closing" data-composition-src="compositions/closing.html" data-start="585.9" data-duration="63.6" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <audio id="voiceover" class="clip" src="assets/audio/mix.m4a" data-start="0" data-duration="649.5" data-track-index="2" data-track-kind="audio" data-volume="1"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>
